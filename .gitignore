@@ -1,0 +1,27 @@
+node_modules
+dist
+.direnv
+*.local
+.env*
+!.envrc
+.claude
+.vscode
+.history
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+*.swp
+*.swo
+*~
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build/cache
+*.tsbuildinfo
+.cache
