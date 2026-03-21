@@ -2,6 +2,8 @@ const i18n = {
   en: {
     title: "BJJ Techniques Tree",
     beltRequirementsBtn: "Belt Requirements",
+    expandAll: "Expand All",
+    collapseAll: "Collapse All",
     beltRequirementsTitle: "Belt Requirements",
     backToTree: "Back to Tree",
     searchPlaceholder: "Search techniques...",
@@ -94,6 +96,8 @@ const i18n = {
   de: {
     title: "BJJ Techniken-Baum",
     beltRequirementsBtn: "Gürtelanforderungen",
+    expandAll: "Alle aufklappen",
+    collapseAll: "Alle zuklappen",
     beltRequirementsTitle: "Gürtelanforderungen",
     backToTree: "Zurück zum Baum",
     searchPlaceholder: "Techniken suchen...",

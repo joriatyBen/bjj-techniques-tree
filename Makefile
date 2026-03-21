@@ -1,5 +1,5 @@
 APP_NAME    := bjj-techniques
-REGISTRY    ?= localhost:5000
+REGISTRY    ?= ghcr.io/joriatyben/bjj-techniques-tree
 TAG         ?= latest
 IMAGE       := $(REGISTRY)/$(APP_NAME):$(TAG)
 NAMESPACE   ?= default

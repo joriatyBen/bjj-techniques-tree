@@ -1,66 +1,127 @@
 import i18n from "./i18n.js";
-
-const BELT_COLORS = {
-  W: { color: "#e5e7eb", text: "#374151", border: "#9ca3af" },
-  B: { color: "#3b82f6", text: "#fff", border: "#2563eb" },
-  P: { color: "#8b5cf6", text: "#fff", border: "#7c3aed" },
-  Br: { color: "#92400e", text: "#fff", border: "#78350f" },
-  Bk: { color: "#1f2937", text: "#fff", border: "#111827" },
-};
+import { BELTS, BG, SURFACE, SURFACE2, BORDER, TEXT, TEXT_MUTED, ACCENT, FF, FF_DISPLAY } from "./theme.js";
 
 export default function BeltRequirements({ lang, onBack, onLangChange }) {
   const t = i18n[lang];
 
   return (
-    <div style={{ fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif", background: "#fff", minHeight: "100vh" }}>
-      <div style={{ padding: "12px 16px", borderBottom: "1px solid #e5e7eb", position: "sticky", top: 0, background: "#fff", zIndex: 10, display: "flex", alignItems: "center", gap: 12 }}>
+    <div style={{ fontFamily: FF, background: BG, minHeight: "100vh", color: TEXT }}>
+
+      {/* ── HEADER ── */}
+      <div style={{
+        padding: "10px 16px",
+        borderBottom: `1px solid ${BORDER}`,
+        position: "sticky", top: 0, background: BG, zIndex: 10,
+        display: "flex", alignItems: "center", gap: 12, flexWrap: "wrap",
+      }}>
         <button onClick={onBack} style={{
-          padding: "5px 14px", borderRadius: 7, fontSize: 12, fontWeight: 600, cursor: "pointer",
-          border: "1px solid #d1d5db", background: "#fff", color: "#374151",
-        }}>{t.backToTree}</button>
-        <h1 style={{ fontSize: 17, fontWeight: 800, margin: 0 }}>{t.beltRequirementsTitle}</h1>
+          padding: "6px 13px", borderRadius: 8, fontSize: 12, fontWeight: 600,
+          cursor: "pointer", border: `1px solid ${BORDER}`,
+          background: SURFACE2, color: TEXT, fontFamily: FF,
+          display: "flex", alignItems: "center", gap: 6,
+          whiteSpace: "nowrap",
+        }}>
+          <span style={{ fontSize: 14, lineHeight: 1 }}>&#8592;</span>
+          {t.backToTree}
+        </button>
+
+        <div style={{ display: "flex", alignItems: "center", gap: 9 }}>
+          <div style={{ width: 3, height: 24, background: ACCENT, borderRadius: 2, flexShrink: 0 }} />
+          <h1 style={{
+            fontFamily: FF_DISPLAY, fontSize: 20, fontWeight: 800,
+            letterSpacing: "0.05em", textTransform: "uppercase",
+            margin: 0, lineHeight: 1, color: TEXT,
+          }}>{t.beltRequirementsTitle}</h1>
+        </div>
+
         <div style={{ marginLeft: "auto", display: "flex", gap: 2 }}>
           {["en", "de"].map(l => (
             <button key={l} onClick={() => onLangChange(l)} style={{
-              padding: "4px 10px", borderRadius: 6, fontSize: 11, fontWeight: 700, cursor: "pointer",
-              border: lang === l ? "2px solid #374151" : "1px solid #d1d5db",
-              background: lang === l ? "#f3f4f6" : "#fff", color: "#374151", textTransform: "uppercase",
+              padding: "5px 9px", borderRadius: 6, fontSize: 10, fontWeight: 700,
+              cursor: "pointer", fontFamily: FF, textTransform: "uppercase",
+              border: lang === l ? `1px solid ${ACCENT}` : `1px solid ${BORDER}`,
+              background: lang === l ? ACCENT + "22" : "transparent",
+              color: lang === l ? ACCENT : TEXT_MUTED,
+              letterSpacing: "0.06em",
             }}>{l}</button>
           ))}
         </div>
       </div>
-      <div style={{ padding: "20px 16px", maxWidth: 800, margin: "0 auto" }}>
+
+      {/* ── CONTENT ── */}
+      <div style={{ padding: "24px 16px", maxWidth: 820, margin: "0 auto" }}>
         {t.beltReqs.map((belt) => {
-          const c = BELT_COLORS[belt.key];
+          const c = BELTS[belt.key];
           return (
             <div key={belt.key} style={{
-              marginBottom: 24, borderRadius: 10,
-              border: `1px solid ${c.border}40`,
+              marginBottom: 16,
+              borderRadius: 12,
+              border: `1px solid ${c.border}35`,
               overflow: "hidden",
+              background: SURFACE,
             }}>
+              {/* Belt header */}
               <div style={{
-                background: c.color, color: c.text,
-                padding: "12px 16px", fontWeight: 700, fontSize: 15,
-                display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 8,
+                background: c.color,
+                padding: "13px 20px",
+                display: "flex", justifyContent: "space-between",
+                alignItems: "center", flexWrap: "wrap", gap: 8,
               }}>
-                <span>{belt.name}</span>
-                <span style={{ fontSize: 11, fontWeight: 400, opacity: 0.85 }}>
-                  {t.minAge}: {belt.age} &middot; {t.timeAtBelt}: {belt.timeAtBelt}
-                </span>
+                <span style={{
+                  fontFamily: FF_DISPLAY,
+                  fontSize: 24, fontWeight: 800,
+                  color: c.text, letterSpacing: "0.05em",
+                  textTransform: "uppercase", lineHeight: 1,
+                }}>{belt.name}</span>
+
+                <div style={{ display: "flex", gap: 16, flexWrap: "wrap" }}>
+                  <span style={{ fontSize: 11, color: c.text, fontWeight: 500 }}>
+                    <span style={{ opacity: 0.65 }}>{t.minAge}:&nbsp;</span>{belt.age}
+                  </span>
+                  <span style={{ fontSize: 11, color: c.text, fontWeight: 500 }}>
+                    <span style={{ opacity: 0.65 }}>{t.timeAtBelt}:&nbsp;</span>{belt.timeAtBelt}
+                  </span>
+                </div>
               </div>
-              <div style={{ padding: "12px 16px" }}>
-                <div style={{ fontSize: 12, color: "#6b7280", marginBottom: 4 }}>
-                  <strong>{t.stripes}:</strong> {belt.stripes}
+
+              {/* Belt body */}
+              <div style={{ padding: "16px 20px" }}>
+                {/* Focus */}
+                <div style={{ marginBottom: 14 }}>
+                  <div style={{
+                    fontSize: 10, textTransform: "uppercase", letterSpacing: "0.08em",
+                    color: TEXT_MUTED, marginBottom: 4, fontWeight: 700,
+                  }}>{t.focus}</div>
+                  <div style={{ fontSize: 13, color: TEXT, lineHeight: 1.55 }}>{belt.focus}</div>
                 </div>
-                <div style={{ fontSize: 12, color: "#6b7280", marginBottom: 10 }}>
-                  <strong>{t.focus}:</strong> {belt.focus}
+
+                {/* Stripes */}
+                <div style={{ marginBottom: 14 }}>
+                  <div style={{
+                    fontSize: 10, textTransform: "uppercase", letterSpacing: "0.08em",
+                    color: TEXT_MUTED, marginBottom: 4, fontWeight: 700,
+                  }}>{t.stripes}</div>
+                  <div style={{ fontSize: 12.5, color: TEXT }}>{belt.stripes}</div>
                 </div>
-                <div style={{ fontSize: 13, fontWeight: 600, color: "#374151", marginBottom: 6 }}>
-                  {t.whatItTakes}
-                </div>
-                <ul style={{ margin: 0, paddingLeft: 18 }}>
+
+                {/* Requirements */}
+                <div style={{
+                  fontSize: 10, textTransform: "uppercase", letterSpacing: "0.08em",
+                  color: TEXT_MUTED, marginBottom: 10, fontWeight: 700,
+                }}>{t.whatItTakes}</div>
+                <ul style={{ margin: 0, padding: 0, listStyle: "none" }}>
                   {belt.requirements.map((req, i) => (
-                    <li key={i} style={{ fontSize: 12.5, color: "#374151", lineHeight: 1.6, marginBottom: 2 }}>{req}</li>
+                    <li key={i} style={{
+                      fontSize: 13, color: TEXT, lineHeight: 1.6,
+                      marginBottom: 7, paddingLeft: 18, position: "relative",
+                    }}>
+                      <span style={{
+                        position: "absolute", left: 0, top: "0.52em",
+                        width: 6, height: 6, borderRadius: "50%",
+                        background: c.color, display: "block", flexShrink: 0,
+                      }} />
+                      {req}
+                    </li>
                   ))}
                 </ul>
               </div>
