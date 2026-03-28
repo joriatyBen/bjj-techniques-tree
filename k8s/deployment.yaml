@@ -14,9 +14,11 @@ spec:
       labels:
         app: bjj-techniques
     spec:
+      imagePullSecrets:
+        - name: ghcr
       containers:
         - name: bjj-techniques
-          image: bjj-techniques:latest
+          image: ghcr.io/joriatyben/bjj-techniques-tree/bjj-techniques:latest
           ports:
             - containerPort: 8080
           resources:

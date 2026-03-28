@@ -2,7 +2,7 @@ APP_NAME    := bjj-techniques
 REGISTRY    ?= ghcr.io/joriatyben/bjj-techniques-tree
 TAG         ?= latest
 IMAGE       := $(REGISTRY)/$(APP_NAME):$(TAG)
-NAMESPACE   ?= default
+NAMESPACE   ?= bjj
 
 .PHONY: build push deploy rollout-status undeploy all
 

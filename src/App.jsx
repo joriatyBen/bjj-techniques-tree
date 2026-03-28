@@ -1,8 +1,9 @@
 import { useState } from "react";
 import BeltRequirements from "./BeltRequirements.jsx";
 import i18n from "./i18n.js";
-import { BELTS, BG, SURFACE2, BORDER, TEXT, TEXT_MUTED, ACCENT, FF, FF_DISPLAY } from "./theme.js";
+import { BELTS, BG, SURFACE, SURFACE2, BORDER, TEXT, TEXT_MUTED, ACCENT, FF, FF_DISPLAY } from "./theme.js";
 import tree from "./data/techniques.js";
+import descriptions from "./data/descriptions.js";
 import { NODE_W, ROOT_W, filterTree, layoutNode, flat, lines, maxD } from "./treeLayout.js";
 
 // Attach a unique path string to each node and strip children of collapsed nodes.
@@ -32,7 +33,9 @@ export default function App() {
   const [beltFilter, setBeltFilter] = useState(null);
   const [tooltip, setTooltip] = useState(null);
   const [collapsed, setCollapsed] = useState(() => collectDeepBranches(tree));
+  const [selectedNode, setSelectedNode] = useState(null);
   const t = i18n[lang];
+  const desc = descriptions[lang] || descriptions.en;
 
   const toggleNode = (path) =>
     setCollapsed(prev => {
@@ -220,7 +223,7 @@ export default function App() {
 
             return (
               <g key={i}
-                onClick={() => { if (isBranch && !isRoot) toggleNode(nd._path); }}
+                onClick={() => { if (!isRoot) setSelectedNode(nd); }}
                 onMouseEnter={e => {
                   if (nd.n.length > 22 || nd.b) setTooltip({
                     text: nd.n + (belt ? ` \u2014 ${t.belts[nd.b]} ${t.belt}` : ""),
@@ -228,7 +231,7 @@ export default function App() {
                   });
                 }}
                 onMouseLeave={() => setTooltip(null)}
-                style={{ cursor: (isBranch && !isRoot) ? "pointer" : "default" }}
+                style={{ cursor: isRoot ? "default" : "pointer" }}
               >
                 {/* Node background rect */}
                 <rect
@@ -262,11 +265,18 @@ export default function App() {
 
                 {/* Expand / collapse chevron for branch nodes */}
                 {isBranch && !isRoot && (
-                  <text
-                    x={nd.x + nd.w - 7} y={nd.y + 3.5}
-                    textAnchor="middle" fontSize={7}
-                    fill={TEXT_MUTED} style={{ pointerEvents: "none", userSelect: "none" }}
-                  >{nd._collapsed ? "▶" : "▼"}</text>
+                  <g
+                    onClick={e => { e.stopPropagation(); toggleNode(nd._path); }}
+                    style={{ cursor: "pointer" }}
+                  >
+                    <rect x={nd.x + nd.w - 18} y={nd.y - 11} width={18} height={22}
+                      fill="transparent" />
+                    <text
+                      x={nd.x + nd.w - 7} y={nd.y + 3.5}
+                      textAnchor="middle" fontSize={7}
+                      fill={TEXT_MUTED} style={{ pointerEvents: "none", userSelect: "none" }}
+                    >{nd._collapsed ? "▶" : "▼"}</text>
+                  </g>
                 )}
               </g>
             );
@@ -275,7 +285,7 @@ export default function App() {
       </div>
 
       {/* ── TOOLTIP ── */}
-      {tooltip && (
+      {tooltip && !selectedNode && (
         <div style={{
           position: "fixed",
           left: tooltip.x + 14, top: tooltip.y - 36,
@@ -288,6 +298,66 @@ export default function App() {
           boxShadow: "0 4px 20px rgba(0,0,0,0.6)",
         }}>{tooltip.text}</div>
       )}
+
+      {/* ── DESCRIPTION MODAL ── */}
+      {selectedNode && (() => {
+        const nd = selectedNode;
+        const belt = nd.b ? BELTS[nd.b] : null;
+        const text = desc[nd.n];
+        return (
+          <div
+            onClick={() => setSelectedNode(null)}
+            style={{
+              position: "fixed", inset: 0, zIndex: 200,
+              background: "rgba(0,0,0,0.65)",
+              display: "flex", alignItems: "center", justifyContent: "center",
+              padding: 16,
+            }}
+          >
+            <div
+              onClick={e => e.stopPropagation()}
+              style={{
+                background: SURFACE, border: `1px solid ${BORDER}`,
+                borderRadius: 14, padding: "20px 24px",
+                maxWidth: 420, width: "100%",
+                boxShadow: "0 8px 40px rgba(0,0,0,0.7)",
+              }}
+            >
+              {/* Header: name + belt badge */}
+              <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 14 }}>
+                {belt && (
+                  <span style={{
+                    padding: "2px 10px", borderRadius: 12, fontSize: 11, fontWeight: 700,
+                    background: belt.color, color: belt.text, flexShrink: 0,
+                  }}>{t.belts[nd.b]}</span>
+                )}
+                <span style={{
+                  fontFamily: FF_DISPLAY, fontSize: 20, fontWeight: 800,
+                  letterSpacing: "0.04em", textTransform: "uppercase",
+                  lineHeight: 1.2, color: TEXT,
+                }}>{nd.n}</span>
+              </div>
+
+              {/* Description */}
+              <p style={{
+                fontSize: 14, lineHeight: 1.65, color: TEXT_MUTED,
+                margin: 0,
+              }}>{text || t.noDescription}</p>
+
+              {/* Close button */}
+              <button
+                onClick={() => setSelectedNode(null)}
+                style={{
+                  marginTop: 16, padding: "7px 20px", borderRadius: 8,
+                  fontSize: 12, fontWeight: 600, cursor: "pointer",
+                  border: `1px solid ${BORDER}`, background: SURFACE2,
+                  color: TEXT, fontFamily: FF, width: "100%",
+                }}
+              >{t.close}</button>
+            </div>
+          </div>
+        );
+      })()}
     </div>
   );
 }
