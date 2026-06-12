@@ -3,7 +3,7 @@
 // v3 stub returning [x,y,z], so positions/frames are already plain arrays here.
 
 export function trimData(nodes, transitions) {
-  const positions = nodes.map((n) => ({ id: n.id, coords: n.position }));
+  const positions = nodes.map((n) => ({ id: n.id, coords: n.position, tags: n.tags || [] }));
   const trimmedTransitions = transitions.map((t) => ({
     id: t.id,
     name: (t.description && t.description[0]) || `transition ${t.id}`,
@@ -19,18 +19,35 @@ export function trimData(nodes, transitions) {
 function slugVariants(name) {
   const slug = name.toLowerCase().trim().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
   const words = slug.split("_").filter(Boolean);
-  const variants = new Set([slug, ...words]);
-  return [...variants];
+  return { slug, words: new Set([slug, ...words]) };
+}
+
+// A GrappleMap tag matches a technique name when it equals a whole word/the full
+// slug, or is a multi-word tag (>= 4 chars) contained in the slug
+// (e.g. "side_control" inside "side_control_side_mount").
+function tagMatches(tag, slug, words) {
+  if (words.has(tag)) return true;
+  if (tag.length >= 4 && slug.includes(tag)) return true;
+  return false;
 }
 
 export function draftMapping(techniqueNames, data) {
+  const posTags = new Map(data.positions.map((p) => [p.id, p.tags || []]));
+
+  // Combined tag set for each transition: its own tags + both endpoints' tags.
+  const transitionTags = data.transitions.map((t) => {
+    const tags = new Set(t.tags);
+    for (const tag of posTags.get(t.from) || []) tags.add(tag);
+    for (const tag of posTags.get(t.to) || []) tags.add(tag);
+    return { id: t.id, tags: [...tags] };
+  });
+
   const map = {};
   for (const name of techniqueNames) {
-    const variants = slugVariants(name);
-    const ids = data.transitions
-      .filter((t) => t.tags.some((tag) => variants.includes(tag)))
+    const { slug, words } = slugVariants(name);
+    map[name] = transitionTags
+      .filter((t) => t.tags.some((tag) => tagMatches(tag, slug, words)))
       .map((t) => t.id);
-    map[name] = ids;
   }
   return map;
 }

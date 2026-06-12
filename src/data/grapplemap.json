@@ -237,6 +237,13 @@
             0.326
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crossface",
+        "side_control",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -476,6 +483,12 @@
             0.255
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "side_control",
+        "top_on_side",
+        "twister_side"
       ]
     },
     {
@@ -715,6 +728,11 @@
             0.304
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "north_south",
+        "top_kneeling"
       ]
     },
     {
@@ -954,6 +972,11 @@
             0.835
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "seatbelt",
+        "top_seated"
       ]
     },
     {
@@ -1193,6 +1216,13 @@
             0.681
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "full_guard",
+        "kimura",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -1432,6 +1462,12 @@
             0.318
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "bottom_seated",
+        "rear_naked_choke",
+        "top_seated"
       ]
     },
     {
@@ -1671,6 +1707,9 @@
             0.385
           ]
         ]
+      ],
+      "tags": [
+        "standing"
       ]
     },
     {
@@ -1910,6 +1949,11 @@
             0.363
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "combat_base",
+        "full_guard"
       ]
     },
     {
@@ -2149,6 +2193,13 @@
             0.046
           ]
         ]
+      ],
+      "tags": [
+        "arm_drag",
+        "bottom_seated",
+        "butterfly",
+        "top_kneeling",
+        "two_on_one"
       ]
     },
     {
@@ -2388,6 +2439,10 @@
             -0.213
           ]
         ]
+      ],
+      "tags": [
+        "darce",
+        "turtle"
       ]
     },
     {
@@ -2627,6 +2682,11 @@
             0.232
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "half_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -2866,6 +2926,10 @@
             0.47
           ]
         ]
+      ],
+      "tags": [
+        "collar_tie",
+        "standing"
       ]
     },
     {
@@ -3105,6 +3169,11 @@
             0.62
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "knee_slice",
+        "quarter_guard"
       ]
     },
     {
@@ -3344,6 +3413,13 @@
             0.308
           ]
         ]
+      ],
+      "tags": [
+        "single_leg_takedown",
+        "sprawl",
+        "top_kneeling",
+        "turtle",
+        "vice_grip"
       ]
     },
     {
@@ -3583,6 +3659,13 @@
             -0.387
           ]
         ]
+      ],
+      "tags": [
+        "bottom_post_hand",
+        "closed_guard",
+        "full_guard",
+        "octopus",
+        "top_kneeling"
       ]
     },
     {
@@ -3822,6 +3905,13 @@
             0.309
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crossface",
+        "frame",
+        "judo_side",
+        "top_on_side"
       ]
     },
     {
@@ -4061,6 +4151,10 @@
             0.728
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "monoplata"
       ]
     },
     {
@@ -4300,6 +4394,13 @@
             0.809
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "judo_side",
+        "side_control",
+        "top_on_side",
+        "whizzer"
       ]
     },
     {
@@ -4539,6 +4640,12 @@
             0.669
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "side_control",
+        "top_arm_pin",
+        "top_underhook"
       ]
     },
     {
@@ -4778,6 +4885,11 @@
             -0.431
           ]
         ]
+      ],
+      "tags": [
+        "half_guard",
+        "octopus",
+        "top_kneeling"
       ]
     },
     {
@@ -5017,6 +5129,14 @@
             0.81
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "bottom_underhook",
+        "knee_slice",
+        "quarter_guard",
+        "top_overhook",
+        "whizzer"
       ]
     },
     {
@@ -5256,6 +5376,10 @@
             0.354
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing"
       ]
     },
     {
@@ -5495,6 +5619,10 @@
             0.296
           ]
         ]
+      ],
+      "tags": [
+        "double_leg_takedown",
+        "sprawl"
       ]
     },
     {
@@ -5734,6 +5862,12 @@
             0.331
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "judo_side",
+        "side_control",
+        "top_on_side"
       ]
     },
     {
@@ -5973,6 +6107,10 @@
             0.403
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "knee_on_belly"
       ]
     },
     {
@@ -6212,6 +6350,10 @@
             0.448
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "top_kneeling"
       ]
     },
     {
@@ -6451,6 +6593,11 @@
             0.313
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "judo_side",
+        "top_on_side"
       ]
     },
     {
@@ -6690,6 +6837,14 @@
             0.312
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crossface",
+        "judo_side",
+        "side_control",
+        "t_rex",
+        "top_on_side"
       ]
     },
     {
@@ -6929,6 +7084,12 @@
             1.105
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "knee_slice",
+        "pass_through",
+        "standing"
       ]
     },
     {
@@ -7168,6 +7329,13 @@
             0.421
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "single_leg_takedown",
+        "top_kneeling",
+        "top_post_hand",
+        "turtle"
       ]
     },
     {
@@ -7407,6 +7575,10 @@
             0.388
           ]
         ]
+      ],
+      "tags": [
+        "arm_drag",
+        "turtle"
       ]
     },
     {
@@ -7646,6 +7818,11 @@
             0.585
           ]
         ]
+      ],
+      "tags": [
+        "body_lock",
+        "top_kneeling",
+        "turtle"
       ]
     },
     {
@@ -7885,6 +8062,10 @@
             -0.627
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "footsies"
       ]
     },
     {
@@ -8124,6 +8305,10 @@
             -0.395
           ]
         ]
+      ],
+      "tags": [
+        "omoplata",
+        "top_kneeling"
       ]
     },
     {
@@ -8363,6 +8548,11 @@
             0.962
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "combat_base",
+        "x_guard"
       ]
     },
     {
@@ -8602,6 +8792,15 @@
             0.544
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "combat_base",
+        "fetal",
+        "knee_slice",
+        "pass_split",
+        "quarter_guard",
+        "t_rex"
       ]
     },
     {
@@ -8841,6 +9040,13 @@
             0.287
           ]
         ]
+      ],
+      "tags": [
+        "arm_drag",
+        "bottom_seated",
+        "half_guard",
+        "top_kneeling",
+        "two_on_one"
       ]
     },
     {
@@ -9080,6 +9286,10 @@
             -0.012
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "deep_half"
       ]
     },
     {
@@ -9319,6 +9529,12 @@
             0.362
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "fetal",
+        "quarter_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -9558,6 +9774,11 @@
             0.67
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "butterfly",
+        "standing"
       ]
     },
     {
@@ -9797,6 +10018,12 @@
             0.631
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "combat_base",
+        "leg_drag",
+        "pass_around"
       ]
     },
     {
@@ -10036,6 +10263,12 @@
             0.55
           ]
         ]
+      ],
+      "tags": [
+        "back_step",
+        "bottom_supine",
+        "half_guard",
+        "pass"
       ]
     },
     {
@@ -10275,6 +10508,10 @@
             0.671
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing"
       ]
     },
     {
@@ -10514,6 +10751,13 @@
             0.671
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "knee_pin",
+        "leg_over_shoulder",
+        "pass_split",
+        "top_kneeling"
       ]
     },
     {
@@ -10753,6 +10997,11 @@
             0.335
           ]
         ]
+      ],
+      "tags": [
+        "arm_drag",
+        "standing",
+        "two_on_one"
       ]
     },
     {
@@ -10992,6 +11241,10 @@
             0.653
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing"
       ]
     },
     {
@@ -11231,6 +11484,10 @@
             0.534
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing"
       ]
     },
     {
@@ -11470,6 +11727,9 @@
             0.012
           ]
         ]
+      ],
+      "tags": [
+        "omoplata"
       ]
     },
     {
@@ -11709,6 +11969,11 @@
             1.066
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "knee_slice",
+        "standing"
       ]
     },
     {
@@ -11948,6 +12213,13 @@
             0.356
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "full_guard",
+        "top_kneeling",
+        "top_post_hand",
+        "top_posture_broken"
       ]
     },
     {
@@ -12187,6 +12459,12 @@
             -0.096
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "bottom_underhook",
+        "side_control",
+        "top_kneeling"
       ]
     },
     {
@@ -12426,6 +12704,14 @@
             0.392
           ]
         ]
+      ],
+      "tags": [
+        "bottom_on_side",
+        "bottom_turned_away",
+        "fetal",
+        "side_control",
+        "t_rex",
+        "top_kneeling"
       ]
     },
     {
@@ -12665,6 +12951,13 @@
             0.521
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "frame",
+        "pass_around",
+        "pimp_arm",
+        "top_kneeling"
       ]
     },
     {
@@ -12904,6 +13197,12 @@
             0.193
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "bottom_underhook",
+        "side_control",
+        "top_kneeling"
       ]
     },
     {
@@ -13143,6 +13442,11 @@
             0.622
           ]
         ]
+      ],
+      "tags": [
+        "overhook",
+        "standing",
+        "underhook"
       ]
     },
     {
@@ -13382,6 +13686,12 @@
             -0.485
           ]
         ]
+      ],
+      "tags": [
+        "bottom_post_hand",
+        "hip_bump",
+        "octopus",
+        "top_kneeling"
       ]
     },
     {
@@ -13621,6 +13931,14 @@
             0.849
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_supine",
+        "crossface",
+        "knee_slice",
+        "quarter_guard",
+        "top_underhook"
       ]
     },
     {
@@ -13860,6 +14178,11 @@
             0.601
           ]
         ]
+      ],
+      "tags": [
+        "armbar",
+        "bottom_supine",
+        "top_supine"
       ]
     },
     {
@@ -14099,6 +14422,11 @@
             0.386
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "closed_guard",
+        "standing"
       ]
     },
     {
@@ -14338,6 +14666,11 @@
             0.586
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "knee_on_belly",
+        "top_underhook"
       ]
     },
     {
@@ -14577,6 +14910,10 @@
             0.133
           ]
         ]
+      ],
+      "tags": [
+        "pass_under",
+        "stacked"
       ]
     },
     {
@@ -14816,6 +15153,9 @@
             0.516
           ]
         ]
+      ],
+      "tags": [
+        "standing"
       ]
     },
     {
@@ -15055,6 +15395,11 @@
             1.19
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "frame",
+        "top_kneeling"
       ]
     },
     {
@@ -15294,6 +15639,10 @@
             0.631
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "double_leg_takedown"
       ]
     },
     {
@@ -15533,6 +15882,10 @@
             0.716
           ]
         ]
+      ],
+      "tags": [
+        "body_lock",
+        "standing"
       ]
     },
     {
@@ -15772,6 +16125,10 @@
             -0.346
           ]
         ]
+      ],
+      "tags": [
+        "single_leg_takedown",
+        "standing"
       ]
     },
     {
@@ -16011,6 +16368,9 @@
             0.357
           ]
         ]
+      ],
+      "tags": [
+        "pass_under"
       ]
     },
     {
@@ -16250,6 +16610,10 @@
             -0.438
           ]
         ]
+      ],
+      "tags": [
+        "single_leg_takedown",
+        "standing"
       ]
     },
     {
@@ -16489,6 +16853,12 @@
             0.357
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "closed_guard",
+        "full_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -16728,6 +17098,11 @@
             0.372
           ]
         ]
+      ],
+      "tags": [
+        "guillotine",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -16967,6 +17342,9 @@
             0.072
           ]
         ]
+      ],
+      "tags": [
+        "single_leg_takedown"
       ]
     },
     {
@@ -17206,6 +17584,12 @@
             0.36
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "closed_guard",
+        "full_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -17445,6 +17829,11 @@
             0.526
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "full_guard",
+        "top_posture_broken"
       ]
     },
     {
@@ -17684,6 +18073,10 @@
             0.205
           ]
         ]
+      ],
+      "tags": [
+        "guillotine",
+        "top_kneeling"
       ]
     },
     {
@@ -17923,7 +18316,8 @@
             0.79
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 75,
@@ -18162,6 +18556,10 @@
             0.243
           ]
         ]
+      ],
+      "tags": [
+        "bottom_kneeling",
+        "guillotine"
       ]
     },
     {
@@ -18401,6 +18799,12 @@
             0.232
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "butterfly",
+        "top_kneeling",
+        "two_on_one"
       ]
     },
     {
@@ -18640,6 +19044,11 @@
             1.076
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "half_guard",
+        "top_underhook"
       ]
     },
     {
@@ -18879,6 +19288,12 @@
             -0.055
           ]
         ]
+      ],
+      "tags": [
+        "overhook",
+        "standing",
+        "underhook",
+        "whizzer"
       ]
     },
     {
@@ -19118,6 +19533,11 @@
             1.116
           ]
         ]
+      ],
+      "tags": [
+        "half_guard",
+        "pass",
+        "top_underhook"
       ]
     },
     {
@@ -19357,6 +19777,11 @@
             0.662
           ]
         ]
+      ],
+      "tags": [
+        "body_lock",
+        "standing",
+        "underhook"
       ]
     },
     {
@@ -19596,6 +20021,9 @@
             0.244
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine"
       ]
     },
     {
@@ -19835,6 +20263,14 @@
             0.018
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crossface",
+        "deep_half",
+        "half_guard",
+        "top_on_side",
+        "top_underhook"
       ]
     },
     {
@@ -20074,6 +20510,11 @@
             0.69
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "butterfly",
+        "pass"
       ]
     },
     {
@@ -20313,6 +20754,10 @@
             0.112
           ]
         ]
+      ],
+      "tags": [
+        "bottom_kneeling",
+        "sprawl"
       ]
     },
     {
@@ -20552,6 +20997,10 @@
             0.748
           ]
         ]
+      ],
+      "tags": [
+        "body_lock",
+        "standing"
       ]
     },
     {
@@ -20791,6 +21240,13 @@
             0.417
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_seated",
+        "butterfly",
+        "top_kneeling",
+        "whizzer"
       ]
     },
     {
@@ -21030,6 +21486,10 @@
             0.135
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "neck_crank"
       ]
     },
     {
@@ -21269,6 +21729,11 @@
             0.416
           ]
         ]
+      ],
+      "tags": [
+        "dogfight",
+        "top_kneeling",
+        "whizzer"
       ]
     },
     {
@@ -21508,6 +21973,12 @@
             1.054
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "half_guard",
+        "hip_pin",
+        "standing"
       ]
     },
     {
@@ -21747,6 +22218,10 @@
             0.481
           ]
         ]
+      ],
+      "tags": [
+        "bottom_double_unders",
+        "standing"
       ]
     },
     {
@@ -21986,6 +22461,14 @@
             0.367
           ]
         ]
+      ],
+      "tags": [
+        "bottom_post_elbow",
+        "bottom_turned_in",
+        "knee_slice",
+        "quarter_guard",
+        "single_leg_takedown",
+        "top_kneeling"
       ]
     },
     {
@@ -22225,6 +22708,10 @@
             0.463
           ]
         ]
+      ],
+      "tags": [
+        "standing",
+        "two_on_one"
       ]
     },
     {
@@ -22464,6 +22951,11 @@
             0.541
           ]
         ]
+      ],
+      "tags": [
+        "arm_drag",
+        "standing",
+        "two_on_one"
       ]
     },
     {
@@ -22703,6 +23195,9 @@
             0.551
           ]
         ]
+      ],
+      "tags": [
+        "standing"
       ]
     },
     {
@@ -22942,6 +23437,11 @@
             0.522
           ]
         ]
+      ],
+      "tags": [
+        "rubber_guard",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -23181,6 +23681,10 @@
             0.436
           ]
         ]
+      ],
+      "tags": [
+        "double_leg_takedown",
+        "standing"
       ]
     },
     {
@@ -23420,6 +23924,10 @@
             0.59
           ]
         ]
+      ],
+      "tags": [
+        "collar_tie",
+        "standing"
       ]
     },
     {
@@ -23659,6 +24167,11 @@
             0.526
           ]
         ]
+      ],
+      "tags": [
+        "armbar",
+        "bottom_supine",
+        "top_kneeling"
       ]
     },
     {
@@ -23898,6 +24411,12 @@
             0.661
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "frame",
+        "judo_side",
+        "t_rex"
       ]
     },
     {
@@ -24137,6 +24656,10 @@
             -0.069
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "deep_half"
       ]
     },
     {
@@ -24376,6 +24899,9 @@
             0.138
           ]
         ]
+      ],
+      "tags": [
+        "omoplata"
       ]
     },
     {
@@ -24615,6 +25141,15 @@
             0.726
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "double_bag",
+        "full_guard",
+        "rubber_guard",
+        "top_kneeling",
+        "top_posture_broken",
+        "top_underhook"
       ]
     },
     {
@@ -24854,6 +25389,12 @@
             0.825
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "rubber_guard",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -25093,6 +25634,12 @@
             1.02
           ]
         ]
+      ],
+      "tags": [
+        "bottom_on_side",
+        "omoplata",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -25332,6 +25879,14 @@
             0.799
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "full_guard",
+        "rubber_guard",
+        "top_kneeling",
+        "top_posture_broken",
+        "top_underhook"
       ]
     },
     {
@@ -25571,6 +26126,9 @@
             0.387
           ]
         ]
+      ],
+      "tags": [
+        "lockdown"
       ]
     },
     {
@@ -25810,6 +26368,13 @@
             0.36
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "full_guard",
+        "rubber_guard",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -26049,6 +26614,13 @@
             0.856
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_turned_in",
+        "butterfly",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -26288,6 +26860,9 @@
             0.546
           ]
         ]
+      ],
+      "tags": [
+        "bottom_kneeling"
       ]
     },
     {
@@ -26527,6 +27102,14 @@
             0.365
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "closed_guard",
+        "collar_tie",
+        "full_guard",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -26766,6 +27349,13 @@
             0.801
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "omoplata",
+        "rubber_guard",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -27005,6 +27595,12 @@
             0.619
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "rubber_guard",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -27244,6 +27840,16 @@
             0.672
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_supine",
+        "crossface",
+        "frame",
+        "half_guard",
+        "pimp_arm",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -27483,6 +28089,11 @@
             0.289
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "slx",
+        "standing"
       ]
     },
     {
@@ -27722,6 +28333,10 @@
             0.198
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "twister_side"
       ]
     },
     {
@@ -27961,6 +28576,12 @@
             0.672
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_supine",
+        "rubber_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -28200,7 +28821,8 @@
             0.322
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 118,
@@ -28439,6 +29061,13 @@
             0.185
           ]
         ]
+      ],
+      "tags": [
+        "arm_drag",
+        "bottom_seated",
+        "butterfly",
+        "top_kneeling",
+        "two_on_one"
       ]
     },
     {
@@ -28678,6 +29307,12 @@
             0.887
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "butterfly",
+        "butterfly_sweep",
+        "engaged_butterfly"
       ]
     },
     {
@@ -28917,6 +29552,11 @@
             0.399
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "seatbelt",
+        "turtle"
       ]
     },
     {
@@ -29156,6 +29796,9 @@
             0.254
           ]
         ]
+      ],
+      "tags": [
+        "twister_side"
       ]
     },
     {
@@ -29395,6 +30038,10 @@
             0.728
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "standing"
       ]
     },
     {
@@ -29634,6 +30281,10 @@
             0.328
           ]
         ]
+      ],
+      "tags": [
+        "lower_back_control",
+        "turtle"
       ]
     },
     {
@@ -29873,6 +30524,12 @@
             0.017
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "bottom_underhook",
+        "half_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -30112,6 +30769,13 @@
             0.223
           ]
         ]
+      ],
+      "tags": [
+        "bottom_on_side",
+        "bottom_turned_away",
+        "side_control",
+        "t_rex",
+        "top_kneeling"
       ]
     },
     {
@@ -30351,6 +31015,13 @@
             0.299
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "grapevine",
+        "side_control",
+        "top_on_side",
+        "twister_side"
       ]
     },
     {
@@ -30590,6 +31261,10 @@
             0.29
           ]
         ]
+      ],
+      "tags": [
+        "lower_back_control",
+        "top_seated"
       ]
     },
     {
@@ -30829,6 +31504,11 @@
             0.941
           ]
         ]
+      ],
+      "tags": [
+        "bottom_on_side",
+        "three_quarter_mount",
+        "top_kneeling"
       ]
     },
     {
@@ -31068,6 +31748,12 @@
             0.326
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "bottom_underhook",
+        "half_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -31307,6 +31993,14 @@
             0.662
           ]
         ]
+      ],
+      "tags": [
+        "back_step",
+        "bottom_turned_in",
+        "half_guard",
+        "pass",
+        "quarter_guard",
+        "twister_side"
       ]
     },
     {
@@ -31546,6 +32240,14 @@
             0.823
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_supine",
+        "frame",
+        "side_control",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -31785,6 +32487,9 @@
             -0.164
           ]
         ]
+      ],
+      "tags": [
+        "knee_bar"
       ]
     },
     {
@@ -32024,6 +32729,14 @@
             0.335
           ]
         ]
+      ],
+      "tags": [
+        "body_lock",
+        "bottom_supine",
+        "bottom_underhook",
+        "crossface",
+        "side_control",
+        "top_kneeling"
       ]
     },
     {
@@ -32263,6 +32976,10 @@
             0.302
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "north_south"
       ]
     },
     {
@@ -32502,6 +33219,10 @@
             0.895
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "rear_naked_choke"
       ]
     },
     {
@@ -32741,6 +33462,10 @@
             0.284
           ]
         ]
+      ],
+      "tags": [
+        "lower_back_control",
+        "top_supine"
       ]
     },
     {
@@ -32980,6 +33705,10 @@
             -0.004
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "deep_half"
       ]
     },
     {
@@ -33219,6 +33948,9 @@
             0.257
           ]
         ]
+      ],
+      "tags": [
+        "lower_back_control"
       ]
     },
     {
@@ -33458,6 +34190,12 @@
             0.77
           ]
         ]
+      ],
+      "tags": [
+        "back_step",
+        "bottom_turned_in",
+        "deep_half",
+        "top_sitting"
       ]
     },
     {
@@ -33697,6 +34435,10 @@
             0.275
           ]
         ]
+      ],
+      "tags": [
+        "top_on_side",
+        "twister_side"
       ]
     },
     {
@@ -33936,6 +34678,9 @@
             -0.079
           ]
         ]
+      ],
+      "tags": [
+        "deep_half"
       ]
     },
     {
@@ -34175,6 +34920,11 @@
             -0.126
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "deep_half",
+        "top_on_side"
       ]
     },
     {
@@ -34414,6 +35164,14 @@
             0.328
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_supine",
+        "crossface",
+        "side_control",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -34653,6 +35411,14 @@
             0.656
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crossface",
+        "frame",
+        "side_control",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -34892,6 +35658,11 @@
             0.653
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "side_control",
+        "t_rex"
       ]
     },
     {
@@ -35131,6 +35902,12 @@
             0.603
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_away",
+        "kimura",
+        "side_control",
+        "top_kneeling"
       ]
     },
     {
@@ -35370,6 +36147,11 @@
             0.64
           ]
         ]
+      ],
+      "tags": [
+        "arm_triangle",
+        "bottom_supine",
+        "side_control"
       ]
     },
     {
@@ -35609,6 +36391,12 @@
             0.716
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "kimura",
+        "north_south",
+        "top_kneeling"
       ]
     },
     {
@@ -35848,6 +36636,11 @@
             0.288
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "butterfly",
+        "combat_base"
       ]
     },
     {
@@ -36087,6 +36880,11 @@
             0.568
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "mount",
+        "top_post_hand"
       ]
     },
     {
@@ -36326,6 +37124,10 @@
             0.612
           ]
         ]
+      ],
+      "tags": [
+        "bottom_double_unders",
+        "butterfly"
       ]
     },
     {
@@ -36565,6 +37367,10 @@
             0.071
           ]
         ]
+      ],
+      "tags": [
+        "sprawl",
+        "turtle"
       ]
     },
     {
@@ -36804,6 +37610,11 @@
             0.849
           ]
         ]
+      ],
+      "tags": [
+        "armbar",
+        "bottom_supine",
+        "spiderweb"
       ]
     },
     {
@@ -37043,6 +37854,10 @@
             0.088
           ]
         ]
+      ],
+      "tags": [
+        "sprawl",
+        "turtle"
       ]
     },
     {
@@ -37282,6 +38097,11 @@
             0.417
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "half_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -37521,6 +38341,12 @@
             1.47
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "half_guard",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -37760,6 +38586,10 @@
             0.366
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "standing"
       ]
     },
     {
@@ -37999,6 +38829,10 @@
             -0.174
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "standing"
       ]
     },
     {
@@ -38238,6 +39072,11 @@
             0.731
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "bottom_turned_away",
+        "seatbelt"
       ]
     },
     {
@@ -38477,6 +39316,10 @@
             0.499
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "pass_split"
       ]
     },
     {
@@ -38716,6 +39559,12 @@
             0.776
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "butterfly",
+        "frame",
+        "top_kneeling"
       ]
     },
     {
@@ -38955,6 +39804,12 @@
             0.638
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "bottom_kneeling",
+        "seatbelt",
+        "turtle"
       ]
     },
     {
@@ -39194,6 +40049,12 @@
             0.363
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "closed_guard",
+        "full_guard",
+        "standing"
       ]
     },
     {
@@ -39433,6 +40294,11 @@
             0.452
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "fetal",
+        "single_leg_takedown"
       ]
     },
     {
@@ -39672,6 +40538,11 @@
             0.481
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "mount",
+        "top_kneeling"
       ]
     },
     {
@@ -39911,6 +40782,15 @@
             0.725
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "bottom_underhook",
+        "closed_guard",
+        "full_guard",
+        "homie",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -40150,6 +41030,11 @@
             0.638
           ]
         ]
+      ],
+      "tags": [
+        "seatbelt",
+        "top_kneeling",
+        "turtle"
       ]
     },
     {
@@ -40389,6 +41274,11 @@
             0.383
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "knee_pin",
+        "standing"
       ]
     },
     {
@@ -40628,6 +41518,12 @@
             -0.066
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "bottom_underhook",
+        "butterfly",
+        "butterfly_sweep"
       ]
     },
     {
@@ -40867,6 +41763,12 @@
             -0.229
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "bottom_underhook",
+        "butterfly",
+        "top_kneeling"
       ]
     },
     {
@@ -41106,6 +42008,12 @@
             0.582
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "frame",
+        "knee_pin",
+        "standing"
       ]
     },
     {
@@ -41345,6 +42253,10 @@
             1.052
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing"
       ]
     },
     {
@@ -41584,6 +42496,13 @@
             0.904
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_supine",
+        "crossface",
+        "knee_on_belly",
+        "top_underhook"
       ]
     },
     {
@@ -41823,6 +42742,12 @@
             0.96
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "pass",
+        "side_control",
+        "top_kneeling"
       ]
     },
     {
@@ -42062,6 +42987,10 @@
             0.36
           ]
         ]
+      ],
+      "tags": [
+        "bottom_double_unders",
+        "butterfly"
       ]
     },
     {
@@ -42301,6 +43230,14 @@
             0.874
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "full_guard",
+        "rubber_guard",
+        "top_kneeling",
+        "top_posture_broken",
+        "top_underhook"
       ]
     },
     {
@@ -42540,6 +43477,9 @@
             0.065
           ]
         ]
+      ],
+      "tags": [
+        "deep_half"
       ]
     },
     {
@@ -42779,6 +43719,12 @@
             0.308
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "combat_base",
+        "fetal",
+        "quarter_guard"
       ]
     },
     {
@@ -43018,6 +43964,11 @@
             0.827
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "spiderweb",
+        "top_seated"
       ]
     },
     {
@@ -43257,6 +44208,13 @@
             -0.437
           ]
         ]
+      ],
+      "tags": [
+        "bottom_double_unders",
+        "bottom_seated",
+        "butterfly",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -43496,6 +44454,9 @@
             -0.5
           ]
         ]
+      ],
+      "tags": [
+        "footsies"
       ]
     },
     {
@@ -43735,6 +44696,9 @@
             -0.22
           ]
         ]
+      ],
+      "tags": [
+        "deep_half"
       ]
     },
     {
@@ -43974,6 +44938,10 @@
             0.578
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "s_mount"
       ]
     },
     {
@@ -44213,6 +45181,12 @@
             0.575
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "half_guard",
+        "pass",
+        "reverse_half"
       ]
     },
     {
@@ -44452,6 +45426,10 @@
             0.657
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing"
       ]
     },
     {
@@ -44691,6 +45669,12 @@
             0.676
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "bottom_underhook",
+        "butterfly",
+        "top_underhook"
       ]
     },
     {
@@ -44930,6 +45914,10 @@
             -0.532
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "pass_split"
       ]
     },
     {
@@ -45169,6 +46157,14 @@
             0.82
           ]
         ]
+      ],
+      "tags": [
+        "bottom_double_unders",
+        "bottom_supine",
+        "butterfly",
+        "butterfly_sweep",
+        "engaged_butterfly",
+        "top_airborne"
       ]
     },
     {
@@ -45408,6 +46404,14 @@
             0.795
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crossface",
+        "side_control",
+        "t_rex",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -45647,6 +46651,11 @@
             0.926
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "mount",
+        "triangle"
       ]
     },
     {
@@ -45886,6 +46895,12 @@
             0.236
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "bottom_underhook",
+        "quarter_guard",
+        "whizzer"
       ]
     },
     {
@@ -46125,6 +47140,10 @@
             0.723
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "knee_on_belly"
       ]
     },
     {
@@ -46364,6 +47383,10 @@
             0.683
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "knee_on_belly"
       ]
     },
     {
@@ -46603,6 +47626,12 @@
             0.463
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "bottom_turned_away",
+        "seatbelt",
+        "side_control"
       ]
     },
     {
@@ -46842,6 +47871,13 @@
             0.574
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "half_guard",
+        "knee_shield",
+        "top_kneeling",
+        "z_guard"
       ]
     },
     {
@@ -47081,6 +48117,12 @@
             0.931
           ]
         ]
+      ],
+      "tags": [
+        "bottom_open_elbow",
+        "bottom_supine",
+        "crossface",
+        "mount"
       ]
     },
     {
@@ -47320,6 +48362,10 @@
             0.617
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "top_on_side"
       ]
     },
     {
@@ -47559,6 +48605,10 @@
             0.654
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "rear_naked_choke"
       ]
     },
     {
@@ -47798,6 +48848,10 @@
             0.174
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "top_kneeling"
       ]
     },
     {
@@ -48037,6 +49091,12 @@
             0.369
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "combat_base",
+        "fetal",
+        "quarter_guard"
       ]
     },
     {
@@ -48276,6 +49336,12 @@
             0.853
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crossface",
+        "three_quarter_mount",
+        "top_kneeling"
       ]
     },
     {
@@ -48515,6 +49581,13 @@
             0.27
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "bottom_underhook",
+        "half_guard",
+        "lockdown",
+        "top_kneeling"
       ]
     },
     {
@@ -48754,6 +49827,12 @@
             0.832
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "mount",
+        "top_double_unders",
+        "top_underhook"
       ]
     },
     {
@@ -48993,6 +50072,12 @@
             0.571
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crossface",
+        "mount",
+        "top_underhook"
       ]
     },
     {
@@ -49232,6 +50317,11 @@
             0.501
           ]
         ]
+      ],
+      "tags": [
+        "bottom_on_side",
+        "half_guard",
+        "lockdown"
       ]
     },
     {
@@ -49471,6 +50561,11 @@
             0.644
           ]
         ]
+      ],
+      "tags": [
+        "arm_triangle",
+        "bottom_supine",
+        "mount"
       ]
     },
     {
@@ -49710,6 +50805,14 @@
             0.825
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_supine",
+        "crossface",
+        "full_guard",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -49949,6 +51052,10 @@
             0.773
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "cradle"
       ]
     },
     {
@@ -50188,6 +51295,14 @@
             0.218
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "fetal",
+        "half_guard",
+        "toehold",
+        "top_kneeling",
+        "z_guard"
       ]
     },
     {
@@ -50427,6 +51542,13 @@
             0.091
           ]
         ]
+      ],
+      "tags": [
+        "bottom_double_unders",
+        "bottom_seated",
+        "closed_guard",
+        "full_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -50666,6 +51788,10 @@
             0.628
           ]
         ]
+      ],
+      "tags": [
+        "roll",
+        "toehold"
       ]
     },
     {
@@ -50905,6 +52031,12 @@
             0.934
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "full_guard",
+        "homie",
+        "top_kneeling"
       ]
     },
     {
@@ -51144,6 +52276,13 @@
             0.4
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_seated",
+        "butterfly",
+        "butterfly_sweep",
+        "top_kneeling"
       ]
     },
     {
@@ -51383,6 +52522,13 @@
             0.517
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "combat_base",
+        "frame",
+        "knee_pin",
+        "pass_split"
       ]
     },
     {
@@ -51622,6 +52768,12 @@
             0.153
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "full_guard",
+        "guillotine",
+        "top_kneeling"
       ]
     },
     {
@@ -51861,6 +53013,10 @@
             -0.35
           ]
         ]
+      ],
+      "tags": [
+        "footsies",
+        "heel_hook"
       ]
     },
     {
@@ -52100,6 +53256,9 @@
             0.315
           ]
         ]
+      ],
+      "tags": [
+        "footsies"
       ]
     },
     {
@@ -52339,6 +53498,11 @@
             0.548
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "mount",
+        "top_kneeling"
       ]
     },
     {
@@ -52578,6 +53742,9 @@
             -0.657
           ]
         ]
+      ],
+      "tags": [
+        "footsies"
       ]
     },
     {
@@ -52817,6 +53984,14 @@
             0.815
           ]
         ]
+      ],
+      "tags": [
+        "bottom_double_unders",
+        "bottom_supine",
+        "closed_guard",
+        "full_guard",
+        "top_post_hand",
+        "top_posture_broken"
       ]
     },
     {
@@ -53056,6 +54231,11 @@
             -0.07
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "top_kneeling",
+        "triangle"
       ]
     },
     {
@@ -53295,6 +54475,11 @@
             0.609
           ]
         ]
+      ],
+      "tags": [
+        "combat_base",
+        "seatbelt",
+        "turtle"
       ]
     },
     {
@@ -53534,6 +54719,14 @@
             0.501
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "bottom_underhook",
+        "half_guard",
+        "lockdown",
+        "top_kneeling",
+        "whizzer"
       ]
     },
     {
@@ -53773,6 +54966,9 @@
             0.605
           ]
         ]
+      ],
+      "tags": [
+        "back"
       ]
     },
     {
@@ -54012,6 +55208,13 @@
             0.245
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crossface",
+        "side_control",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -54251,6 +55454,11 @@
             0.507
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "top_kneeling",
+        "triangle"
       ]
     },
     {
@@ -54490,6 +55698,12 @@
             0.551
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "full_guard",
+        "kimura",
+        "top_kneeling"
       ]
     },
     {
@@ -54729,6 +55943,14 @@
             0.8
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "full_guard",
+        "rubber_guard",
+        "top_kneeling",
+        "top_posture_broken",
+        "top_underhook"
       ]
     },
     {
@@ -54968,6 +56190,13 @@
             1.09
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_away",
+        "side_control",
+        "top_double_unders",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -55207,6 +56436,15 @@
             0.33
           ]
         ]
+      ],
+      "tags": [
+        "bottom_double_unders",
+        "bottom_turned_in",
+        "fetal",
+        "half_guard",
+        "lockdown",
+        "top_kneeling",
+        "whizzer"
       ]
     },
     {
@@ -55446,6 +56684,9 @@
             -0.569
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine"
       ]
     },
     {
@@ -55685,6 +56926,14 @@
             0.557
           ]
         ]
+      ],
+      "tags": [
+        "body_lock",
+        "bottom_post_hand",
+        "full_guard",
+        "hip_bump",
+        "sweep",
+        "top_kneeling"
       ]
     },
     {
@@ -55924,6 +57173,13 @@
             0.018
           ]
         ]
+      ],
+      "tags": [
+        "bottom_post_elbow",
+        "full_guard",
+        "hip_bump",
+        "sweep",
+        "top_kneeling"
       ]
     },
     {
@@ -56163,6 +57419,11 @@
             0.25
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "stacked",
+        "standing"
       ]
     },
     {
@@ -56402,6 +57663,10 @@
             0.392
           ]
         ]
+      ],
+      "tags": [
+        "top_kneeling",
+        "triangle"
       ]
     },
     {
@@ -56641,6 +57906,12 @@
             0.594
           ]
         ]
+      ],
+      "tags": [
+        "leg_smash",
+        "pass_around",
+        "passing",
+        "top_kneeling"
       ]
     },
     {
@@ -56880,6 +58151,9 @@
             0.64
           ]
         ]
+      ],
+      "tags": [
+        "turtle"
       ]
     },
     {
@@ -57119,6 +58393,13 @@
             0.164
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_seated",
+        "butterfly",
+        "collar_tie",
+        "top_kneeling"
       ]
     },
     {
@@ -57358,6 +58639,10 @@
             0.517
           ]
         ]
+      ],
+      "tags": [
+        "top_kneeling",
+        "triangle"
       ]
     },
     {
@@ -57597,6 +58882,11 @@
             0.477
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "top_kneeling",
+        "triangle"
       ]
     },
     {
@@ -57836,6 +59126,11 @@
             0.212
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "judo_side",
+        "neck_crank"
       ]
     },
     {
@@ -58075,6 +59370,9 @@
             0.639
           ]
         ]
+      ],
+      "tags": [
+        "turtle"
       ]
     },
     {
@@ -58314,6 +59612,13 @@
             0.184
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_seated",
+        "bottom_underhook",
+        "butterfly",
+        "top_kneeling"
       ]
     },
     {
@@ -58553,6 +59858,10 @@
             0.535
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "seatbelt"
       ]
     },
     {
@@ -58792,6 +60101,10 @@
             0.002
           ]
         ]
+      ],
+      "tags": [
+        "top_kneeling",
+        "triangle"
       ]
     },
     {
@@ -59031,6 +60344,16 @@
             0.724
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "crossface",
+        "frame",
+        "half_guard",
+        "lockdown",
+        "pimp_arm",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -59270,6 +60593,10 @@
             0.348
           ]
         ]
+      ],
+      "tags": [
+        "lower_back_control",
+        "truck"
       ]
     },
     {
@@ -59509,6 +60836,12 @@
             0.132
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "combat_base",
+        "kimura",
+        "shoulder_lock"
       ]
     },
     {
@@ -59748,6 +61081,11 @@
             0.479
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "spiderweb",
+        "top_seated"
       ]
     },
     {
@@ -59987,6 +61325,10 @@
             0.669
           ]
         ]
+      ],
+      "tags": [
+        "darce",
+        "standing"
       ]
     },
     {
@@ -60226,6 +61568,15 @@
             0.321
           ]
         ]
+      ],
+      "tags": [
+        "bottom_post_elbow",
+        "bottom_turned_in",
+        "bottom_underhook",
+        "half_guard",
+        "lockdown",
+        "top_kneeling",
+        "whizzer"
       ]
     },
     {
@@ -60465,6 +61816,11 @@
             0.635
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "seatbelt",
+        "top_on_side"
       ]
     },
     {
@@ -60704,6 +62060,12 @@
             0.167
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_seated",
+        "butterfly",
+        "top_kneeling"
       ]
     },
     {
@@ -60943,6 +62305,12 @@
             0.289
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "grapevine",
+        "top_on_side",
+        "twister_side"
       ]
     },
     {
@@ -61182,6 +62550,11 @@
             0.797
           ]
         ]
+      ],
+      "tags": [
+        "bottom_on_side",
+        "bottom_turned_away",
+        "mount"
       ]
     },
     {
@@ -61421,6 +62794,12 @@
             0.272
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "kimura",
+        "side_control",
+        "top_kneeling"
       ]
     },
     {
@@ -61660,6 +63039,13 @@
             0.174
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_seated",
+        "bottom_underhook",
+        "butterfly",
+        "top_kneeling"
       ]
     },
     {
@@ -61899,6 +63285,12 @@
             0.921
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "bottom_supine",
+        "seatbelt",
+        "top_on_side"
       ]
     },
     {
@@ -62138,6 +63530,11 @@
             0.297
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "side_control",
+        "top_kneeling"
       ]
     },
     {
@@ -62377,6 +63774,14 @@
             0.709
           ]
         ]
+      ],
+      "tags": [
+        "bottom_double_unders",
+        "bottom_supine",
+        "crossface",
+        "half_guard",
+        "lockdown",
+        "top_kneeling"
       ]
     },
     {
@@ -62616,6 +64021,11 @@
             0.236
           ]
         ]
+      ],
+      "tags": [
+        "arm_choke",
+        "bottom_turned_in",
+        "neck_crank"
       ]
     },
     {
@@ -62855,6 +64265,13 @@
             0.308
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "darce",
+        "fetal",
+        "half_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -63094,6 +64511,10 @@
             -0.046
           ]
         ]
+      ],
+      "tags": [
+        "armbar",
+        "bottom_supine"
       ]
     },
     {
@@ -63333,6 +64754,13 @@
             0.559
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "full_guard",
+        "top_kneeling",
+        "top_post_hand",
+        "top_posture_broken"
       ]
     },
     {
@@ -63572,6 +65000,12 @@
             0.358
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "closed_guard",
+        "full_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -63811,6 +65245,10 @@
             0.524
           ]
         ]
+      ],
+      "tags": [
+        "top_kneeling",
+        "triangle"
       ]
     },
     {
@@ -64050,6 +65488,12 @@
             0.274
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "judo_side",
+        "side_control",
+        "top_on_side"
       ]
     },
     {
@@ -64289,6 +65733,11 @@
             0.686
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "judo_side",
+        "side_control"
       ]
     },
     {
@@ -64528,6 +65977,10 @@
             0.202
           ]
         ]
+      ],
+      "tags": [
+        "lower_back_control",
+        "top_supine"
       ]
     },
     {
@@ -64767,6 +66220,11 @@
             0.264
           ]
         ]
+      ],
+      "tags": [
+        "top_supine",
+        "truck",
+        "twister"
       ]
     },
     {
@@ -65006,6 +66464,9 @@
             0.634
           ]
         ]
+      ],
+      "tags": [
+        "back"
       ]
     },
     {
@@ -65245,6 +66706,14 @@
             0.95
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "closed_guard",
+        "full_guard",
+        "rubber_guard",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -65484,6 +66953,13 @@
             0.508
           ]
         ]
+      ],
+      "tags": [
+        "bottom_kneeling",
+        "bottom_underhook",
+        "dogfight",
+        "top_kneeling",
+        "whizzer"
       ]
     },
     {
@@ -65723,6 +67199,10 @@
             0.831
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "spiderweb"
       ]
     },
     {
@@ -65962,6 +67442,15 @@
             0.775
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "double_bag",
+        "full_guard",
+        "rubber_guard",
+        "top_kneeling",
+        "top_posture_broken",
+        "top_underhook"
       ]
     },
     {
@@ -66201,6 +67690,12 @@
             0.105
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "bottom_seated",
+        "seatbelt",
+        "top_seated"
       ]
     },
     {
@@ -66440,6 +67935,11 @@
             0.813
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "butterfly",
+        "top_kneeling"
       ]
     },
     {
@@ -66679,6 +68179,11 @@
             0.28
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "butterfly",
+        "top_kneeling"
       ]
     },
     {
@@ -66918,6 +68423,9 @@
             -0.568
           ]
         ]
+      ],
+      "tags": [
+        "omoplata"
       ]
     },
     {
@@ -67157,6 +68665,12 @@
             0.626
           ]
         ]
+      ],
+      "tags": [
+        "bottom_on_side",
+        "omoplata",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -67396,6 +68910,11 @@
             0.505
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "butterfly",
+        "top_kneeling"
       ]
     },
     {
@@ -67635,6 +69154,9 @@
             0.467
           ]
         ]
+      ],
+      "tags": [
+        "omoplata"
       ]
     },
     {
@@ -67874,6 +69396,10 @@
             0.679
           ]
         ]
+      ],
+      "tags": [
+        "spider_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -68113,6 +69639,9 @@
             -0.283
           ]
         ]
+      ],
+      "tags": [
+        "omoplata"
       ]
     },
     {
@@ -68352,6 +69881,9 @@
             0.783
           ]
         ]
+      ],
+      "tags": [
+        "omoplata"
       ]
     },
     {
@@ -68591,6 +70123,10 @@
             0.856
           ]
         ]
+      ],
+      "tags": [
+        "bottom_inverted",
+        "standing"
       ]
     },
     {
@@ -68830,6 +70366,9 @@
             0.392
           ]
         ]
+      ],
+      "tags": [
+        "turtle"
       ]
     },
     {
@@ -69069,6 +70608,11 @@
             0.238
           ]
         ]
+      ],
+      "tags": [
+        "single_leg_takedown",
+        "sprawl",
+        "turtle"
       ]
     },
     {
@@ -69308,6 +70852,11 @@
             0.561
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "pass_under",
+        "top_kneeling"
       ]
     },
     {
@@ -69547,6 +71096,13 @@
             0.921
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crossface",
+        "half_guard",
+        "top_on_side",
+        "top_underhook"
       ]
     },
     {
@@ -69786,6 +71342,12 @@
             0.592
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "bottom_underhook",
+        "combat_base",
+        "side_control"
       ]
     },
     {
@@ -70025,6 +71587,11 @@
             -0.574
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "side_control",
+        "standing"
       ]
     },
     {
@@ -70264,6 +71831,11 @@
             0.634
           ]
         ]
+      ],
+      "tags": [
+        "collar_tie",
+        "standing",
+        "wrist_control"
       ]
     },
     {
@@ -70503,6 +72075,12 @@
             0.951
           ]
         ]
+      ],
+      "tags": [
+        "arm_triangle",
+        "bottom_supine",
+        "half_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -70742,6 +72320,12 @@
             -0.244
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "darce",
+        "side_control",
+        "top_kneeling"
       ]
     },
     {
@@ -70981,6 +72565,12 @@
             0.642
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "combat_base",
+        "leg_drag",
+        "t_rex"
       ]
     },
     {
@@ -71220,6 +72810,10 @@
             0.044
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "standing"
       ]
     },
     {
@@ -71459,6 +73053,11 @@
             0.557
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "combat_base",
+        "x_guard"
       ]
     },
     {
@@ -71698,6 +73297,11 @@
             0.94
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing",
+        "x_guard"
       ]
     },
     {
@@ -71937,6 +73541,11 @@
             -0.18
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing",
+        "x_guard"
       ]
     },
     {
@@ -72176,6 +73785,12 @@
             0.908
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "cradle",
+        "crossface",
+        "side_control"
       ]
     },
     {
@@ -72415,6 +74030,12 @@
             0.685
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crossface",
+        "side_control",
+        "top_kneeling"
       ]
     },
     {
@@ -72654,6 +74275,11 @@
             -0.169
           ]
         ]
+      ],
+      "tags": [
+        "darce",
+        "north_south",
+        "top_kneeling"
       ]
     },
     {
@@ -72893,6 +74519,13 @@
             0.408
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "bottom_turned_away",
+        "fetal",
+        "seatbelt",
+        "side_control"
       ]
     },
     {
@@ -73132,6 +74765,13 @@
             -0.086
           ]
         ]
+      ],
+      "tags": [
+        "body_lock",
+        "bottom_seated",
+        "bottom_underhook",
+        "butterfly",
+        "top_kneeling"
       ]
     },
     {
@@ -73371,6 +75011,12 @@
             1.136
           ]
         ]
+      ],
+      "tags": [
+        "body_lock",
+        "bottom_supine",
+        "butterfly",
+        "engaged_butterfly"
       ]
     },
     {
@@ -73610,6 +75256,11 @@
             0.616
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "knee_slice",
+        "standing"
       ]
     },
     {
@@ -73849,6 +75500,10 @@
             0.758
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "pass_over"
       ]
     },
     {
@@ -74088,6 +75743,13 @@
             0.843
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "bottom_underhook",
+        "butterfly",
+        "homie",
+        "top_kneeling"
       ]
     },
     {
@@ -74327,6 +75989,13 @@
             -0.159
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "bottom_underhook",
+        "butterfly",
+        "homie",
+        "top_kneeling"
       ]
     },
     {
@@ -74566,6 +76235,9 @@
             0.256
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine"
       ]
     },
     {
@@ -74805,6 +76477,15 @@
             0.024
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "fetal",
+        "half_guard",
+        "knee_slice",
+        "quarter_guard",
+        "top_kneeling",
+        "z_guard"
       ]
     },
     {
@@ -75044,6 +76725,9 @@
             0.596
           ]
         ]
+      ],
+      "tags": [
+        "footsies"
       ]
     },
     {
@@ -75283,6 +76967,11 @@
             0.505
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "full_guard",
+        "standing"
       ]
     },
     {
@@ -75522,6 +77211,12 @@
             0.604
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "footsies",
+        "leg_drag",
+        "top_seated"
       ]
     },
     {
@@ -75761,6 +77456,11 @@
             0.653
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "leg_drag",
+        "top_kneeling"
       ]
     },
     {
@@ -76000,6 +77700,14 @@
             0.837
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "bottom_underhook",
+        "full_guard",
+        "homie",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -76239,6 +77947,13 @@
             0.8
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "full_guard",
+        "rubber_guard",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -76478,6 +78193,13 @@
             0.829
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "full_guard",
+        "rubber_guard",
+        "stacked",
+        "top_posture_broken"
       ]
     },
     {
@@ -76717,6 +78439,11 @@
             0.831
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "spiderweb",
+        "top_seated"
       ]
     },
     {
@@ -76956,6 +78683,11 @@
             -0.27
           ]
         ]
+      ],
+      "tags": [
+        "50_50",
+        "footsies",
+        "heel_hook"
       ]
     },
     {
@@ -77195,6 +78927,11 @@
             -0.548
           ]
         ]
+      ],
+      "tags": [
+        "50_50",
+        "bottom_supine",
+        "standing"
       ]
     },
     {
@@ -77434,6 +79171,14 @@
             0.624
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_seated",
+        "butterfly",
+        "butterfly_sweep",
+        "top_kneeling",
+        "top_post_hand"
       ]
     },
     {
@@ -77673,6 +79418,11 @@
             0.793
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "top_kneeling",
+        "two_on_one"
       ]
     },
     {
@@ -77912,6 +79662,11 @@
             0.065
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "combat_base",
+        "two_on_one"
       ]
     },
     {
@@ -78151,6 +79906,13 @@
             -0.006
           ]
         ]
+      ],
+      "tags": [
+        "arm_drag",
+        "bottom_seated",
+        "butterfly",
+        "combat_base",
+        "two_on_one"
       ]
     },
     {
@@ -78390,6 +80152,11 @@
             0.316
           ]
         ]
+      ],
+      "tags": [
+        "butterfly",
+        "butterfly_sweep",
+        "collar_tie"
       ]
     },
     {
@@ -78629,6 +80396,12 @@
             0.311
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "full_guard",
+        "knee_slice",
+        "pass_through"
       ]
     },
     {
@@ -78868,6 +80641,11 @@
             0.519
           ]
         ]
+      ],
+      "tags": [
+        "back_step",
+        "knee_slice",
+        "quarter_guard"
       ]
     },
     {
@@ -79107,6 +80885,12 @@
             0.159
           ]
         ]
+      ],
+      "tags": [
+        "back_step",
+        "bottom_turned_in",
+        "quarter_guard",
+        "top_seated"
       ]
     },
     {
@@ -79346,6 +81130,10 @@
             0.071
           ]
         ]
+      ],
+      "tags": [
+        "sprawl",
+        "turtle"
       ]
     },
     {
@@ -79585,6 +81373,11 @@
             -0.197
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "three_quarter_mount",
+        "top_underhook"
       ]
     },
     {
@@ -79824,6 +81617,10 @@
             0.814
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "top_underhook"
       ]
     },
     {
@@ -80063,6 +81860,10 @@
             0.433
           ]
         ]
+      ],
+      "tags": [
+        "butterfly_sweep",
+        "engaged_butterfly"
       ]
     },
     {
@@ -80302,6 +82103,12 @@
             0.767
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "lockdown",
+        "top_double_unders",
+        "top_underhook"
       ]
     },
     {
@@ -80541,6 +82348,10 @@
             0.892
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "lockdown"
       ]
     },
     {
@@ -80780,6 +82591,10 @@
             0.921
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "lockdown"
       ]
     },
     {
@@ -81019,6 +82834,13 @@
             0.346
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "double_bag",
+        "rubber_guard",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -81258,6 +83080,13 @@
             0.362
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "double_bag",
+        "rubber_guard",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -81497,6 +83326,12 @@
             0.449
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "rubber_guard",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -81736,6 +83571,11 @@
             0.181
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "half_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -81975,6 +83815,14 @@
             0.847
           ]
         ]
+      ],
+      "tags": [
+        "arm_triangle",
+        "bottom_supine",
+        "half_guard",
+        "lockdown",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -82214,6 +84062,10 @@
             0.706
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "lockdown"
       ]
     },
     {
@@ -82453,6 +84305,17 @@
             0.526
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_turned_in",
+        "butterfly",
+        "head_grind",
+        "knee_pin",
+        "pass_split",
+        "top_kneeling",
+        "top_posture_broken",
+        "wrist_control"
       ]
     },
     {
@@ -82692,6 +84555,9 @@
             0.236
           ]
         ]
+      ],
+      "tags": [
+        "footsies"
       ]
     },
     {
@@ -82931,6 +84797,9 @@
             0.366
           ]
         ]
+      ],
+      "tags": [
+        "footsies"
       ]
     },
     {
@@ -83170,6 +85039,11 @@
             1.177
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "footsies",
+        "top_seated"
       ]
     },
     {
@@ -83409,6 +85283,9 @@
             0.501
           ]
         ]
+      ],
+      "tags": [
+        "footsies"
       ]
     },
     {
@@ -83648,6 +85525,9 @@
             0.941
           ]
         ]
+      ],
+      "tags": [
+        "footsies"
       ]
     },
     {
@@ -83887,6 +85767,12 @@
             -0.005
           ]
         ]
+      ],
+      "tags": [
+        "bottom_double_unders",
+        "bottom_seated",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -84126,6 +86012,11 @@
             0.951
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crossface",
+        "mount"
       ]
     },
     {
@@ -84365,6 +86256,10 @@
             0.578
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "mount"
       ]
     },
     {
@@ -84604,6 +86499,13 @@
             0.729
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "bottom_underhook",
+        "quarter_guard",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -84843,6 +86745,10 @@
             0.781
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "monoplata"
       ]
     },
     {
@@ -85082,6 +86988,9 @@
             0.138
           ]
         ]
+      ],
+      "tags": [
+        "omoplata"
       ]
     },
     {
@@ -85321,6 +87230,10 @@
             -0.435
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "monoplata"
       ]
     },
     {
@@ -85560,6 +87473,10 @@
             0.678
           ]
         ]
+      ],
+      "tags": [
+        "pass_under",
+        "stacked"
       ]
     },
     {
@@ -85799,6 +87716,11 @@
             0.455
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "knee_pin",
+        "standing"
       ]
     },
     {
@@ -86038,6 +87960,12 @@
             -0.551
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "leg_drag",
+        "lockdown",
+        "top_kneeling"
       ]
     },
     {
@@ -86277,6 +88205,10 @@
             0.667
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_away",
+        "side_control"
       ]
     },
     {
@@ -86516,6 +88448,11 @@
             0.953
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crossface",
+        "mount"
       ]
     },
     {
@@ -86755,6 +88692,10 @@
             0.939
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "s_mount"
       ]
     },
     {
@@ -86994,6 +88935,9 @@
             0.393
           ]
         ]
+      ],
+      "tags": [
+        "crucifix"
       ]
     },
     {
@@ -87233,6 +89177,10 @@
             0.831
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "spiderweb"
       ]
     },
     {
@@ -87472,6 +89420,11 @@
             0.575
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "combat_base",
+        "slx"
       ]
     },
     {
@@ -87711,6 +89664,10 @@
             -0.177
           ]
         ]
+      ],
+      "tags": [
+        "single_leg_takedown",
+        "standing"
       ]
     },
     {
@@ -87950,6 +89907,11 @@
             -0.979
           ]
         ]
+      ],
+      "tags": [
+        "crucifix",
+        "seatbelt",
+        "turtle"
       ]
     },
     {
@@ -88189,6 +90151,11 @@
             -0.13
           ]
         ]
+      ],
+      "tags": [
+        "double_leg_takedown",
+        "sprawl",
+        "turtle"
       ]
     },
     {
@@ -88428,6 +90395,13 @@
             0.284
           ]
         ]
+      ],
+      "tags": [
+        "bottom_post_elbow",
+        "bottom_turned_in",
+        "half_guard",
+        "top_kneeling",
+        "z_guard"
       ]
     },
     {
@@ -88667,6 +90641,11 @@
             0.841
           ]
         ]
+      ],
+      "tags": [
+        "crucifix",
+        "seatbelt",
+        "turtle"
       ]
     },
     {
@@ -88906,6 +90885,10 @@
             -0.207
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "standing"
       ]
     },
     {
@@ -89145,6 +91128,10 @@
             0.075
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "standing"
       ]
     },
     {
@@ -89384,6 +91371,11 @@
             0.25
           ]
         ]
+      ],
+      "tags": [
+        "body_lock",
+        "stacked",
+        "top_kneeling"
       ]
     },
     {
@@ -89623,6 +91615,10 @@
             0.756
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing"
       ]
     },
     {
@@ -89862,6 +91858,13 @@
             0.329
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "closed_guard",
+        "full_guard",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -90101,6 +92104,13 @@
             0.353
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "closed_guard",
+        "full_guard",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -90340,6 +92350,12 @@
             0.974
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_away",
+        "fetal",
+        "standing",
+        "t_rex"
       ]
     },
     {
@@ -90579,6 +92595,10 @@
             0.358
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "standing"
       ]
     },
     {
@@ -90818,6 +92838,13 @@
             0.265
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "bottom_underhook",
+        "side_control",
+        "top_on_side",
+        "twister_side"
       ]
     },
     {
@@ -91057,6 +93084,13 @@
             0.032
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "bottom_underhook",
+        "darce",
+        "side_control",
+        "vice_grip"
       ]
     },
     {
@@ -91296,6 +93330,10 @@
             -0.106
           ]
         ]
+      ],
+      "tags": [
+        "turtle",
+        "vice_grip"
       ]
     },
     {
@@ -91535,6 +93573,13 @@
             -0.231
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "fetal",
+        "side_control",
+        "t_rex",
+        "vice_grip"
       ]
     },
     {
@@ -91774,7 +93819,8 @@
             0.309
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 384,
@@ -92013,6 +94059,9 @@
             0.483
           ]
         ]
+      ],
+      "tags": [
+        "combat_base"
       ]
     },
     {
@@ -92252,7 +94301,8 @@
             0.054
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 386,
@@ -92491,6 +94541,12 @@
             -0.173
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "bottom_underhook",
+        "crossface",
+        "half_guard"
       ]
     },
     {
@@ -92730,6 +94786,10 @@
             0.623
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "reverse_half"
       ]
     },
     {
@@ -92969,6 +95029,10 @@
             0.537
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "twister_pass"
       ]
     },
     {
@@ -93208,6 +95272,10 @@
             0.491
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing"
       ]
     },
     {
@@ -93447,6 +95515,10 @@
             -0.532
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing"
       ]
     },
     {
@@ -93686,6 +95758,10 @@
             0.828
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "leg_ride"
       ]
     },
     {
@@ -93925,6 +96001,11 @@
             0.01
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing",
+        "x_guard"
       ]
     },
     {
@@ -94164,6 +96245,12 @@
             0.93
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "crossface",
+        "leg_drag",
+        "top_underhook"
       ]
     },
     {
@@ -94403,6 +96490,14 @@
             0.331
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_supine",
+        "crossface",
+        "side_control",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -94642,6 +96737,12 @@
             0.828
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "crossface",
+        "pass_around",
+        "top_underhook"
       ]
     },
     {
@@ -94881,6 +96982,11 @@
             0.702
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "leg_drag",
+        "top_underhook"
       ]
     },
     {
@@ -95120,6 +97226,12 @@
             0.319
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "full_guard",
+        "top_kneeling",
+        "wrist_control"
       ]
     },
     {
@@ -95359,6 +97471,11 @@
             0.215
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "judo_side",
+        "top_underhook"
       ]
     },
     {
@@ -95598,6 +97715,13 @@
             0.184
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "butterfly",
+        "guillotine",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -95837,6 +97961,12 @@
             0.952
           ]
         ]
+      ],
+      "tags": [
+        "ankle_pick",
+        "bottom_supine",
+        "standing",
+        "trip"
       ]
     },
     {
@@ -96076,7 +98206,8 @@
             0.05
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 402,
@@ -96315,6 +98446,12 @@
             0.789
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "spider_guard",
+        "top_kneeling",
+        "wrist_control"
       ]
     },
     {
@@ -96554,6 +98691,13 @@
             0.86
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "full_guard",
+        "kimura",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -96793,6 +98937,12 @@
             -0.079
           ]
         ]
+      ],
+      "tags": [
+        "bottom_post_elbow",
+        "bottom_seated",
+        "full_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -97032,6 +99182,13 @@
             -0.105
           ]
         ]
+      ],
+      "tags": [
+        "body_lock",
+        "bottom_post_elbow",
+        "full_guard",
+        "kimura",
+        "top_kneeling"
       ]
     },
     {
@@ -97271,6 +99428,11 @@
             0.655
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "side_control",
+        "t_rex"
       ]
     },
     {
@@ -97510,6 +99672,10 @@
             0.502
           ]
         ]
+      ],
+      "tags": [
+        "collar_tie",
+        "standing"
       ]
     },
     {
@@ -97749,6 +99915,9 @@
             0.526
           ]
         ]
+      ],
+      "tags": [
+        "reverse_butterfly"
       ]
     },
     {
@@ -97988,6 +100157,12 @@
             0.134
           ]
         ]
+      ],
+      "tags": [
+        "bottom_post_hand",
+        "closed_guard",
+        "full_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -98227,6 +100402,12 @@
             0.794
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_supine",
+        "crossface",
+        "top_underhook"
       ]
     },
     {
@@ -98466,6 +100647,10 @@
             0.433
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing"
       ]
     },
     {
@@ -98705,6 +100890,10 @@
             0.14
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "knee_bar"
       ]
     },
     {
@@ -98944,6 +101133,9 @@
             -0.12
           ]
         ]
+      ],
+      "tags": [
+        "knee_bar"
       ]
     },
     {
@@ -99183,6 +101375,13 @@
             0.889
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crossface",
+        "three_quarter_mount",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -99422,6 +101621,9 @@
             0.151
           ]
         ]
+      ],
+      "tags": [
+        "knee_bar"
       ]
     },
     {
@@ -99661,6 +101863,10 @@
             0.519
           ]
         ]
+      ],
+      "tags": [
+        "half_guard",
+        "lockdown"
       ]
     },
     {
@@ -99900,6 +102106,11 @@
             -0.017
           ]
         ]
+      ],
+      "tags": [
+        "double_leg_takedown",
+        "funk",
+        "top_kneeling"
       ]
     },
     {
@@ -100139,6 +102350,10 @@
             -0.18
           ]
         ]
+      ],
+      "tags": [
+        "funk",
+        "top_kneeling"
       ]
     },
     {
@@ -100378,6 +102593,10 @@
             0.681
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "mount"
       ]
     },
     {
@@ -100617,6 +102836,10 @@
             0.386
           ]
         ]
+      ],
+      "tags": [
+        "bridge",
+        "side_control"
       ]
     },
     {
@@ -100856,6 +103079,9 @@
             0.267
           ]
         ]
+      ],
+      "tags": [
+        "omoplata"
       ]
     },
     {
@@ -101095,6 +103321,12 @@
             0.037
           ]
         ]
+      ],
+      "tags": [
+        "collar_tie",
+        "overhook",
+        "standing",
+        "underhook"
       ]
     },
     {
@@ -101334,6 +103566,9 @@
             0.828
           ]
         ]
+      ],
+      "tags": [
+        "standing"
       ]
     },
     {
@@ -101573,6 +103808,10 @@
             0.521
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing"
       ]
     },
     {
@@ -101812,6 +104051,10 @@
             0.531
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing"
       ]
     },
     {
@@ -102051,6 +104294,12 @@
             0.355
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "closed_guard",
+        "collar_tie",
+        "top_posture_broken"
       ]
     },
     {
@@ -102290,6 +104539,13 @@
             0.362
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "closed_guard",
+        "collar_tie",
+        "full_guard",
+        "top_posture_broken"
       ]
     },
     {
@@ -102529,6 +104785,12 @@
             0.402
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "closed_guard",
+        "full_guard",
+        "irish_collar"
       ]
     },
     {
@@ -102768,6 +105030,12 @@
             0.404
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "full_guard",
+        "irish_collar",
+        "wrist_control"
       ]
     },
     {
@@ -103007,6 +105275,12 @@
             0.426
           ]
         ]
+      ],
+      "tags": [
+        "boston_handshake",
+        "bottom_supine",
+        "grapevine",
+        "top_posture_broken"
       ]
     },
     {
@@ -103246,6 +105520,12 @@
             0.409
           ]
         ]
+      ],
+      "tags": [
+        "boston_handshake",
+        "bottom_supine",
+        "full_guard",
+        "top_posture_broken"
       ]
     },
     {
@@ -103485,6 +105765,13 @@
             0.39
           ]
         ]
+      ],
+      "tags": [
+        "boston_handshake",
+        "bottom_supine",
+        "full_guard",
+        "top_posture_broken",
+        "triangle"
       ]
     },
     {
@@ -103724,6 +106011,11 @@
             0.079
           ]
         ]
+      ],
+      "tags": [
+        "full_guard",
+        "shoulder_pin",
+        "top_kneeling"
       ]
     },
     {
@@ -103963,6 +106255,10 @@
             -0.155
           ]
         ]
+      ],
+      "tags": [
+        "full_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -104202,6 +106498,10 @@
             -0.207
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "standing"
       ]
     },
     {
@@ -104441,6 +106741,10 @@
             -0.293
           ]
         ]
+      ],
+      "tags": [
+        "single_leg_takedown",
+        "standing"
       ]
     },
     {
@@ -104680,6 +106984,11 @@
             0.767
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "combat_base",
+        "leg_drag"
       ]
     },
     {
@@ -104919,6 +107228,13 @@
             0.572
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_away",
+        "crossface",
+        "leg_drag",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -105158,6 +107474,11 @@
             0.407
           ]
         ]
+      ],
+      "tags": [
+        "ashi",
+        "bottom_supine",
+        "combat_base"
       ]
     },
     {
@@ -105397,6 +107718,11 @@
             0.317
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "pass_around",
+        "standing"
       ]
     },
     {
@@ -105636,6 +107962,11 @@
             -0.193
           ]
         ]
+      ],
+      "tags": [
+        "standing",
+        "throw",
+        "trip"
       ]
     },
     {
@@ -105875,6 +108206,10 @@
             0.457
           ]
         ]
+      ],
+      "tags": [
+        "single_leg_takedown",
+        "standing"
       ]
     },
     {
@@ -106114,6 +108449,10 @@
             1.267
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing"
       ]
     },
     {
@@ -106353,6 +108692,10 @@
             0.724
           ]
         ]
+      ],
+      "tags": [
+        "standing",
+        "two_on_one"
       ]
     },
     {
@@ -106592,6 +108935,9 @@
             0.028
           ]
         ]
+      ],
+      "tags": [
+        "standing"
       ]
     },
     {
@@ -106831,6 +109177,11 @@
             0.31
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "side_control",
+        "top_underhook"
       ]
     },
     {
@@ -107070,6 +109421,9 @@
             0.12
           ]
         ]
+      ],
+      "tags": [
+        "te_waza"
       ]
     },
     {
@@ -107309,6 +109663,10 @@
             0.53
           ]
         ]
+      ],
+      "tags": [
+        "collar_tie",
+        "standing"
       ]
     },
     {
@@ -107548,6 +109906,11 @@
             0.42
           ]
         ]
+      ],
+      "tags": [
+        "collar_tie",
+        "standing",
+        "underhook"
       ]
     },
     {
@@ -107787,6 +110150,10 @@
             0.533
           ]
         ]
+      ],
+      "tags": [
+        "single_leg_takedown",
+        "standing"
       ]
     },
     {
@@ -108026,6 +110393,10 @@
             0.272
           ]
         ]
+      ],
+      "tags": [
+        "single_leg_takedown",
+        "standing"
       ]
     },
     {
@@ -108265,6 +110636,10 @@
             0.092
           ]
         ]
+      ],
+      "tags": [
+        "single_leg_takedown",
+        "standing"
       ]
     },
     {
@@ -108504,6 +110879,11 @@
             0.679
           ]
         ]
+      ],
+      "tags": [
+        "combat_base",
+        "single_leg_takedown",
+        "standing"
       ]
     },
     {
@@ -108743,6 +111123,10 @@
             0.374
           ]
         ]
+      ],
+      "tags": [
+        "kick",
+        "standing"
       ]
     },
     {
@@ -108982,6 +111366,10 @@
             0.305
           ]
         ]
+      ],
+      "tags": [
+        "kick",
+        "standing"
       ]
     },
     {
@@ -109221,6 +111609,11 @@
             0.268
           ]
         ]
+      ],
+      "tags": [
+        "combat_base",
+        "single_leg_takedown",
+        "standing"
       ]
     },
     {
@@ -109460,6 +111853,13 @@
             0.358
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "closed_guard",
+        "collar_tie",
+        "full_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -109699,6 +112099,13 @@
             0.137
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "bottom_turned_in",
+        "full_guard",
+        "shoulder_pin",
+        "top_kneeling"
       ]
     },
     {
@@ -109938,6 +112345,11 @@
             -0.28
           ]
         ]
+      ],
+      "tags": [
+        "ankle_pick",
+        "collar_tie",
+        "standing"
       ]
     },
     {
@@ -110177,6 +112589,12 @@
             1.485
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crossface",
+        "frame",
+        "top_kneeling"
       ]
     },
     {
@@ -110416,6 +112834,10 @@
             0.479
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "seatbelt"
       ]
     },
     {
@@ -110655,6 +113077,12 @@
             0.358
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "closed_guard",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -110894,6 +113322,10 @@
             1.143
           ]
         ]
+      ],
+      "tags": [
+        "quarter_guard",
+        "top_underhook"
       ]
     },
     {
@@ -111133,6 +113565,13 @@
             0.498
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "half_guard",
+        "top_kneeling",
+        "wrist_pin",
+        "z_guard"
       ]
     },
     {
@@ -111372,6 +113811,11 @@
             0.539
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "knee_slice",
+        "wrist_pin"
       ]
     },
     {
@@ -111611,6 +114055,11 @@
             0.496
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "slx",
+        "standing"
       ]
     },
     {
@@ -111850,6 +114299,11 @@
             -0.161
           ]
         ]
+      ],
+      "tags": [
+        "guard_pull",
+        "single_leg_takedown",
+        "standing"
       ]
     },
     {
@@ -112089,6 +114543,12 @@
             -0.719
           ]
         ]
+      ],
+      "tags": [
+        "arm_drag",
+        "bottom_seated",
+        "butterfly",
+        "top_kneeling"
       ]
     },
     {
@@ -112328,6 +114788,11 @@
             0.368
           ]
         ]
+      ],
+      "tags": [
+        "guard_pull",
+        "overhook",
+        "standing"
       ]
     },
     {
@@ -112567,6 +115032,9 @@
             0.19
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated"
       ]
     },
     {
@@ -112806,6 +115274,12 @@
             0.38
           ]
         ]
+      ],
+      "tags": [
+        "ankle_pick",
+        "inside_trip",
+        "standing",
+        "trip"
       ]
     },
     {
@@ -113045,6 +115519,11 @@
             0.346
           ]
         ]
+      ],
+      "tags": [
+        "collar_tie",
+        "standing",
+        "wrist_control"
       ]
     },
     {
@@ -113284,6 +115763,12 @@
             -0.191
           ]
         ]
+      ],
+      "tags": [
+        "overhook",
+        "standing",
+        "underhook",
+        "wrist_control"
       ]
     },
     {
@@ -113523,6 +116008,11 @@
             0.383
           ]
         ]
+      ],
+      "tags": [
+        "standing",
+        "underhook",
+        "wrist_control"
       ]
     },
     {
@@ -113762,6 +116252,10 @@
             0.573
           ]
         ]
+      ],
+      "tags": [
+        "collar_tie",
+        "standing"
       ]
     },
     {
@@ -114001,6 +116495,13 @@
             0.84
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_supine",
+        "closed_guard",
+        "full_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -114240,6 +116741,10 @@
             0.443
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "spiderweb"
       ]
     },
     {
@@ -114479,6 +116984,11 @@
             0.485
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing",
+        "x_guard"
       ]
     },
     {
@@ -114718,6 +117228,13 @@
             0.583
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crossface",
+        "leg_drag",
+        "top_kneeling",
+        "top_underhook"
       ]
     },
     {
@@ -114957,6 +117474,10 @@
             1.128
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "top_kneeling"
       ]
     },
     {
@@ -115196,6 +117717,10 @@
             0.639
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing"
       ]
     },
     {
@@ -115435,6 +117960,12 @@
             0.327
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "knee_pin",
+        "pass_around",
+        "standing"
       ]
     },
     {
@@ -115674,6 +118205,11 @@
             -0.098
           ]
         ]
+      ],
+      "tags": [
+        "arm_drag",
+        "single_leg_takedown",
+        "standing"
       ]
     },
     {
@@ -115913,6 +118449,11 @@
             0.386
           ]
         ]
+      ],
+      "tags": [
+        "arm_drag",
+        "single_leg_takedown",
+        "standing"
       ]
     },
     {
@@ -116152,6 +118693,12 @@
             1.189
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "frame",
+        "half_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -116391,6 +118938,15 @@
             1.084
           ]
         ]
+      ],
+      "tags": [
+        "bottom_post_elbow",
+        "bottom_turned_in",
+        "bottom_underhook",
+        "half_guard",
+        "top_kneeling",
+        "top_overhook",
+        "whizzer"
       ]
     },
     {
@@ -116630,6 +119186,12 @@
             0.918
           ]
         ]
+      ],
+      "tags": [
+        "bottom_post_elbow",
+        "bottom_underhook",
+        "half_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -116869,6 +119431,11 @@
             0.728
           ]
         ]
+      ],
+      "tags": [
+        "body_lock",
+        "kimura",
+        "standing"
       ]
     },
     {
@@ -117108,6 +119675,10 @@
             0.608
           ]
         ]
+      ],
+      "tags": [
+        "double_leg_takedown",
+        "standing"
       ]
     },
     {
@@ -117347,6 +119918,9 @@
             0.339
           ]
         ]
+      ],
+      "tags": [
+        "double_leg_takedown"
       ]
     },
     {
@@ -117586,6 +120160,11 @@
             0.037
           ]
         ]
+      ],
+      "tags": [
+        "kimura",
+        "single_leg_takedown",
+        "standing"
       ]
     },
     {
@@ -117825,6 +120404,9 @@
             0.042
           ]
         ]
+      ],
+      "tags": [
+        "standing"
       ]
     },
     {
@@ -118064,6 +120646,12 @@
             -0.361
           ]
         ]
+      ],
+      "tags": [
+        "bottom_double_unders",
+        "bridge",
+        "judo_side",
+        "side_control"
       ]
     },
     {
@@ -118303,6 +120891,12 @@
             0.704
           ]
         ]
+      ],
+      "tags": [
+        "body_lock",
+        "bottom_turned_away",
+        "headlock",
+        "side_control"
       ]
     },
     {
@@ -118542,6 +121136,10 @@
             0.299
           ]
         ]
+      ],
+      "tags": [
+        "kimura",
+        "top_kneeling"
       ]
     },
     {
@@ -118781,6 +121379,11 @@
             -0.412
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "kimura",
+        "side_control"
       ]
     },
     {
@@ -119020,6 +121623,9 @@
             0.083
           ]
         ]
+      ],
+      "tags": [
+        "kimura"
       ]
     },
     {
@@ -119259,6 +121865,14 @@
             0.344
           ]
         ]
+      ],
+      "tags": [
+        "bottom_post_elbow",
+        "bottom_turned_in",
+        "bottom_underhook",
+        "half_guard",
+        "knee_pin",
+        "top_kneeling"
       ]
     },
     {
@@ -119498,6 +122112,11 @@
             0.299
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "half_guard",
+        "kimura"
       ]
     },
     {
@@ -119737,6 +122356,12 @@
             0.1
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crucifix",
+        "kimura",
+        "top_on_side"
       ]
     },
     {
@@ -119976,6 +122601,13 @@
             -0.159
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crucifix",
+        "kimura",
+        "top_on_side",
+        "triangle"
       ]
     },
     {
@@ -120215,6 +122847,13 @@
             -0.269
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crucifix",
+        "kimura",
+        "top_kneeling",
+        "triangle"
       ]
     },
     {
@@ -120454,6 +123093,11 @@
             0.6
           ]
         ]
+      ],
+      "tags": [
+        "bottom_double_unders",
+        "bottom_supine",
+        "quarter_guard"
       ]
     },
     {
@@ -120693,6 +123337,10 @@
             0.353
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "turtle"
       ]
     },
     {
@@ -120932,7 +123580,8 @@
             -0.037
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 506,
@@ -121171,6 +123820,9 @@
             0.638
           ]
         ]
+      ],
+      "tags": [
+        "turtle"
       ]
     },
     {
@@ -121410,6 +124062,11 @@
             0.392
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "turtle",
+        "wrist_control"
       ]
     },
     {
@@ -121649,6 +124306,11 @@
             0.582
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "seatbelt",
+        "turtle"
       ]
     },
     {
@@ -121888,6 +124550,11 @@
             0.639
           ]
         ]
+      ],
+      "tags": [
+        "arm_drag",
+        "bottom_supine",
+        "top_kneeling"
       ]
     },
     {
@@ -122127,6 +124794,11 @@
             -0.713
           ]
         ]
+      ],
+      "tags": [
+        "guillotine",
+        "half_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -122366,6 +125038,14 @@
             0.715
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_supine",
+        "rubber_guard",
+        "three_quarter_guard",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -122605,6 +125285,11 @@
             0.499
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "rubber_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -122844,6 +125529,10 @@
             0.095
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "top_kneeling"
       ]
     },
     {
@@ -123083,6 +125772,11 @@
             0.313
           ]
         ]
+      ],
+      "tags": [
+        "ankle_pick",
+        "overhook",
+        "standing"
       ]
     },
     {
@@ -123322,6 +126016,11 @@
             -0.048
           ]
         ]
+      ],
+      "tags": [
+        "ankle_pick",
+        "overhook",
+        "standing"
       ]
     },
     {
@@ -123561,6 +126260,10 @@
             0.346
           ]
         ]
+      ],
+      "tags": [
+        "standing",
+        "underhook"
       ]
     },
     {
@@ -123800,6 +126503,10 @@
             -0.465
           ]
         ]
+      ],
+      "tags": [
+        "single_leg_takedown",
+        "standing"
       ]
     },
     {
@@ -124039,6 +126746,12 @@
             -1.131
           ]
         ]
+      ],
+      "tags": [
+        "body_lock",
+        "bottom_double_unders",
+        "leg_smash",
+        "top_kneeling"
       ]
     },
     {
@@ -124278,6 +126991,10 @@
             0.634
           ]
         ]
+      ],
+      "tags": [
+        "leg_smash",
+        "top_kneeling"
       ]
     },
     {
@@ -124517,6 +127234,15 @@
             0.46
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "collar_tie",
+        "frame",
+        "half_guard",
+        "top_kneeling",
+        "wrist_control",
+        "z_guard"
       ]
     },
     {
@@ -124756,6 +127482,10 @@
             -0.002
           ]
         ]
+      ],
+      "tags": [
+        "inverted_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -124995,6 +127725,12 @@
             0.072
           ]
         ]
+      ],
+      "tags": [
+        "bottom_double_unders",
+        "bottom_kneeling",
+        "dogfight",
+        "top_kneeling"
       ]
     },
     {
@@ -125234,6 +127970,11 @@
             0.148
           ]
         ]
+      ],
+      "tags": [
+        "bottom_kneeling",
+        "dogfight",
+        "top_kneeling"
       ]
     },
     {
@@ -125473,6 +128214,11 @@
             0.475
           ]
         ]
+      ],
+      "tags": [
+        "bottom_double_unders",
+        "bottom_supine",
+        "three_quarter_mount"
       ]
     },
     {
@@ -125712,6 +128458,9 @@
             -0.287
           ]
         ]
+      ],
+      "tags": [
+        "three_quarter_mount"
       ]
     },
     {
@@ -125951,6 +128700,10 @@
             0.96
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "leg_over_shoulder"
       ]
     },
     {
@@ -126190,6 +128943,10 @@
             0.818
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "bottom_prone"
       ]
     },
     {
@@ -126429,6 +129186,10 @@
             0.466
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "rear_naked_choke"
       ]
     },
     {
@@ -126668,6 +129429,10 @@
             0.624
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "rear_naked_choke"
       ]
     },
     {
@@ -126907,6 +129672,11 @@
             0.627
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "mount",
+        "top_kneeling"
       ]
     },
     {
@@ -127146,6 +129916,10 @@
             0.745
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "monoplata"
       ]
     },
     {
@@ -127385,6 +130159,11 @@
             0.502
           ]
         ]
+      ],
+      "tags": [
+        "inside_trip",
+        "standing",
+        "trip"
       ]
     },
     {
@@ -127624,6 +130403,10 @@
             0.239
           ]
         ]
+      ],
+      "tags": [
+        "all_fours",
+        "standing"
       ]
     },
     {
@@ -127863,6 +130646,11 @@
             0.323
           ]
         ]
+      ],
+      "tags": [
+        "bottom_double_unders",
+        "bridge",
+        "side_control"
       ]
     },
     {
@@ -128102,6 +130890,10 @@
             0.528
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "combat_base"
       ]
     },
     {
@@ -128341,6 +131133,11 @@
             0.644
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "full_guard",
+        "standing"
       ]
     },
     {
@@ -128580,6 +131377,10 @@
             0.474
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing"
       ]
     },
     {
@@ -128819,6 +131620,11 @@
             0.258
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "mount",
+        "top_kneeling"
       ]
     },
     {
@@ -129058,6 +131864,11 @@
             0.485
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "seatbelt",
+        "standing"
       ]
     },
     {
@@ -129297,6 +132108,13 @@
             -0.378
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_supine",
+        "closed_guard",
+        "collar_tie",
+        "top_kneeling"
       ]
     },
     {
@@ -129536,6 +132354,10 @@
             0.549
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "rear_naked_choke"
       ]
     },
     {
@@ -129775,6 +132597,12 @@
             0.654
           ]
         ]
+      ],
+      "tags": [
+        "bottom_on_side",
+        "bottom_turned_away",
+        "side_control",
+        "top_kneeling"
       ]
     },
     {
@@ -130014,6 +132842,12 @@
             0.883
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "cradle",
+        "lockdown",
+        "top_kneeling"
       ]
     },
     {
@@ -130253,6 +133087,14 @@
             0.912
           ]
         ]
+      ],
+      "tags": [
+        "bottom_overhook",
+        "bottom_supine",
+        "half_guard",
+        "lockdown",
+        "top_double_unders",
+        "top_kneeling"
       ]
     },
     {
@@ -130492,6 +133334,11 @@
             0.458
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "lockdown",
+        "top_kneeling"
       ]
     },
     {
@@ -130731,6 +133578,13 @@
             0.929
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "half_guard",
+        "lockdown",
+        "top_double_unders",
+        "top_kneeling"
       ]
     },
     {
@@ -130970,6 +133824,12 @@
             0.513
           ]
         ]
+      ],
+      "tags": [
+        "bottom_kneeling",
+        "single_leg_takedown",
+        "sprawl",
+        "top_kneeling"
       ]
     },
     {
@@ -131209,6 +134069,13 @@
             0.012
           ]
         ]
+      ],
+      "tags": [
+        "bottom_seated",
+        "bottom_underhook",
+        "combat_base",
+        "half_guard",
+        "wrist_control"
       ]
     },
     {
@@ -131448,6 +134315,12 @@
             -0.067
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "frame",
+        "half_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -131687,6 +134560,12 @@
             0.579
           ]
         ]
+      ],
+      "tags": [
+        "bottom_kneeling",
+        "bottom_underhook",
+        "dogfight",
+        "top_kneeling"
       ]
     },
     {
@@ -131926,6 +134805,13 @@
             0.491
           ]
         ]
+      ],
+      "tags": [
+        "bottom_post_elbow",
+        "bottom_turned_in",
+        "bottom_underhook",
+        "half_guard",
+        "top_kneeling"
       ]
     },
     {
@@ -132165,6 +135051,11 @@
             0.044
           ]
         ]
+      ],
+      "tags": [
+        "bottom_kneeling",
+        "top_kneeling",
+        "turtle"
       ]
     },
     {
@@ -132404,6 +135295,14 @@
             0.201
           ]
         ]
+      ],
+      "tags": [
+        "back",
+        "bottom_kneeling",
+        "dogfight",
+        "seatbelt",
+        "top_kneeling",
+        "turtle"
       ]
     },
     {
@@ -132643,6 +135542,10 @@
             -0.051
           ]
         ]
+      ],
+      "tags": [
+        "standing",
+        "te_waza"
       ]
     },
     {
@@ -132882,6 +135785,12 @@
             0.306
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "frame",
+        "north_south",
+        "top_kneeling"
       ]
     },
     {
@@ -133121,6 +136030,14 @@
             1.477
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "crossface",
+        "frame",
+        "half_guard",
+        "t_rex",
+        "top_kneeling"
       ]
     },
     {
@@ -133360,6 +136277,11 @@
             -0.062
           ]
         ]
+      ],
+      "tags": [
+        "collar_tie",
+        "standing",
+        "underhook"
       ]
     },
     {
@@ -133599,6 +136521,10 @@
             -0.111
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing"
       ]
     },
     {
@@ -133838,6 +136764,10 @@
             0.617
           ]
         ]
+      ],
+      "tags": [
+        "body_lock",
+        "standing"
       ]
     },
     {
@@ -134077,6 +137007,11 @@
             1.383
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "butterfly",
+        "top_post_hand"
       ]
     },
     {
@@ -134316,6 +137251,12 @@
             0.025
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "standing",
+        "wrist_control",
+        "x_guard"
       ]
     },
     {
@@ -134555,6 +137496,11 @@
             0.605
           ]
         ]
+      ],
+      "tags": [
+        "collar_tie",
+        "standing",
+        "wrist_control"
       ]
     },
     {
@@ -134794,6 +137740,10 @@
             0.116
           ]
         ]
+      ],
+      "tags": [
+        "duck_under",
+        "standing"
       ]
     },
     {
@@ -135033,6 +137983,11 @@
             0.167
           ]
         ]
+      ],
+      "tags": [
+        "single_leg_takedown",
+        "standing",
+        "wrist_control"
       ]
     },
     {
@@ -135272,6 +138227,12 @@
             0.464
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "bottom_turned_in",
+        "knee_pin",
+        "top_kneeling"
       ]
     },
     {
@@ -135511,6 +138472,10 @@
             -0.184
           ]
         ]
+      ],
+      "tags": [
+        "duck_under",
+        "standing"
       ]
     },
     {
@@ -135750,6 +138715,11 @@
             1.082
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "frame",
+        "half_guard"
       ]
     },
     {
@@ -135989,6 +138959,11 @@
             0.868
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "lockdown",
+        "three_quarter_mount"
       ]
     },
     {
@@ -136228,6 +139203,10 @@
             0.606
           ]
         ]
+      ],
+      "tags": [
+        "crab_ride",
+        "standing"
       ]
     },
     {
@@ -136467,6 +139446,10 @@
             0.02
           ]
         ]
+      ],
+      "tags": [
+        "crab_ride",
+        "standing"
       ]
     },
     {
@@ -136706,6 +139689,10 @@
             0.005
           ]
         ]
+      ],
+      "tags": [
+        "crab_ride",
+        "standing"
       ]
     },
     {
@@ -136945,6 +139932,9 @@
             0.46
           ]
         ]
+      ],
+      "tags": [
+        "standing"
       ]
     },
     {
@@ -137184,6 +140174,10 @@
             0.168
           ]
         ]
+      ],
+      "tags": [
+        "lower_back_control",
+        "turtle"
       ]
     },
     {
@@ -137423,6 +140417,10 @@
             0.216
           ]
         ]
+      ],
+      "tags": [
+        "north_south",
+        "top_kneeling"
       ]
     },
     {
@@ -137662,6 +140660,9 @@
             0.576
           ]
         ]
+      ],
+      "tags": [
+        "crab_ride"
       ]
     },
     {
@@ -137901,6 +140902,11 @@
             0.508
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "pass_double_under",
+        "top_kneeling"
       ]
     },
     {
@@ -138140,6 +141146,9 @@
             0.618
           ]
         ]
+      ],
+      "tags": [
+        "turtle"
       ]
     },
     {
@@ -138379,6 +141388,9 @@
             0.038
           ]
         ]
+      ],
+      "tags": [
+        "standing"
       ]
     },
     {
@@ -138618,6 +141630,11 @@
             0.309
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "collar_tie",
+        "knee_on_belly"
       ]
     },
     {
@@ -138857,6 +141874,10 @@
             -0.126
           ]
         ]
+      ],
+      "tags": [
+        "kimura",
+        "roll"
       ]
     },
     {
@@ -139096,6 +142117,14 @@
             0.999
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "closed_guard",
+        "frame",
+        "full_guard",
+        "top_kneeling",
+        "top_posture_broken"
       ]
     },
     {
@@ -139335,6 +142364,10 @@
             -0.011
           ]
         ]
+      ],
+      "tags": [
+        "collar_tie",
+        "standing"
       ]
     },
     {
@@ -139574,6 +142607,10 @@
             0.975
           ]
         ]
+      ],
+      "tags": [
+        "body_lock",
+        "standing"
       ]
     },
     {
@@ -139813,7 +142850,8 @@
             0.617
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 585,
@@ -140052,7 +143090,8 @@
             0.522
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 586,
@@ -140291,6 +143330,11 @@
             0.58
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "crossface",
+        "half_guard"
       ]
     },
     {
@@ -140530,7 +143574,8 @@
             -0.34
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 588,
@@ -140769,6 +143814,12 @@
             0.846
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "leg_smash",
+        "passing",
+        "top_kneeling"
       ]
     },
     {
@@ -141008,6 +144059,13 @@
             0.46
           ]
         ]
+      ],
+      "tags": [
+        "frame",
+        "half_guard",
+        "knee_shield",
+        "wrist_control",
+        "z_guard"
       ]
     },
     {
@@ -141247,6 +144305,10 @@
             -0.423
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "leg_over_shoulder"
       ]
     },
     {
@@ -141486,6 +144548,11 @@
             0.809
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "butterfly",
+        "combat_base"
       ]
     },
     {
@@ -141725,6 +144792,9 @@
             0.877
           ]
         ]
+      ],
+      "tags": [
+        "leg_over_shoulder"
       ]
     },
     {
@@ -141964,6 +145034,9 @@
             0.411
           ]
         ]
+      ],
+      "tags": [
+        "leg_over_shoulder"
       ]
     },
     {
@@ -142203,7 +145276,8 @@
             0.69
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 595,
@@ -142442,6 +145516,13 @@
             0.293
           ]
         ]
+      ],
+      "tags": [
+        "bottom_turned_in",
+        "frame",
+        "half_guard",
+        "knee_shield",
+        "top_kneeling"
       ]
     },
     {
@@ -142681,6 +145762,10 @@
             -0.214
           ]
         ]
+      ],
+      "tags": [
+        "roll",
+        "turtle"
       ]
     },
     {
@@ -142920,6 +146005,11 @@
             0.262
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "stacked",
+        "standing"
       ]
     },
     {
@@ -143159,6 +146249,10 @@
             0.346
           ]
         ]
+      ],
+      "tags": [
+        "50_50",
+        "combat_base"
       ]
     },
     {
@@ -143398,7 +146492,8 @@
             0.135
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 600,
@@ -143637,6 +146732,11 @@
             0.138
           ]
         ]
+      ],
+      "tags": [
+        "bottom_supine",
+        "lat_trap",
+        "side_ctrl"
       ]
     },
     {
@@ -143876,7 +146976,8 @@
             0.179
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 602,
@@ -144115,7 +147216,8 @@
             1.054
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 603,
@@ -144354,7 +147456,8 @@
             0.238
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 604,
@@ -144593,7 +147696,8 @@
             0.942
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 605,
@@ -144832,7 +147936,8 @@
             0.4
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 606,
@@ -145071,7 +148176,8 @@
             0.736
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 607,
@@ -145310,7 +148416,8 @@
             0.364
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 608,
@@ -145549,7 +148656,8 @@
             0.234
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 609,
@@ -145788,7 +148896,8 @@
             -0.192
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 610,
@@ -146027,7 +149136,8 @@
             0.822
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 611,
@@ -146266,7 +149376,8 @@
             -0.408
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 612,
@@ -146505,7 +149616,8 @@
             0.644
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 613,
@@ -146744,7 +149856,8 @@
             0.158
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 614,
@@ -146983,7 +150096,8 @@
             0.461
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 615,
@@ -147222,7 +150336,8 @@
             0.823
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 616,
@@ -147461,7 +150576,8 @@
             0.863
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 617,
@@ -147700,7 +150816,8 @@
             0.894
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 618,
@@ -147939,7 +151056,8 @@
             0.294
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 619,
@@ -148178,7 +151296,8 @@
             0.303
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 620,
@@ -148417,7 +151536,8 @@
             0.636
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 621,
@@ -148656,7 +151776,8 @@
             -0.278
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 622,
@@ -148895,7 +152016,8 @@
             -0.629
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 623,
@@ -149134,7 +152256,8 @@
             0.665
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 624,
@@ -149373,7 +152496,8 @@
             0.177
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 625,
@@ -149612,7 +152736,8 @@
             0.76
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 626,
@@ -149851,7 +152976,8 @@
             0.596
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 627,
@@ -150090,7 +153216,8 @@
             0.808
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 628,
@@ -150329,7 +153456,8 @@
             0.541
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 629,
@@ -150568,7 +153696,8 @@
             0.309
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 630,
@@ -150807,7 +153936,8 @@
             0.927
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 631,
@@ -151046,7 +154176,8 @@
             -0.039
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 632,
@@ -151285,7 +154416,8 @@
             0.563
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 633,
@@ -151524,7 +154656,8 @@
             -0.038
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 634,
@@ -151763,7 +154896,8 @@
             0.037
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 635,
@@ -152002,7 +155136,8 @@
             0.031
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 636,
@@ -152241,7 +155376,8 @@
             0.804
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 637,
@@ -152480,7 +155616,8 @@
             -0.586
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 638,
@@ -152719,7 +155856,8 @@
             0.015
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 639,
@@ -152958,7 +156096,8 @@
             -0.263
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 640,
@@ -153197,7 +156336,8 @@
             0.398
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 641,
@@ -153436,7 +156576,8 @@
             -0.296
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 642,
@@ -153675,7 +156816,8 @@
             0.113
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 643,
@@ -153914,7 +157056,8 @@
             0.821
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 644,
@@ -154153,7 +157296,8 @@
             0.648
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 645,
@@ -154392,7 +157536,8 @@
             0.286
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 646,
@@ -154631,7 +157776,8 @@
             0.318
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 647,
@@ -154870,7 +158016,8 @@
             0.36
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 648,
@@ -155109,7 +158256,8 @@
             0.647
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 649,
@@ -155348,7 +158496,8 @@
             0.764
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 650,
@@ -155587,7 +158736,8 @@
             0.944
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 651,
@@ -155826,7 +158976,8 @@
             0.202
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 652,
@@ -156065,7 +159216,8 @@
             -1.324
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 653,
@@ -156304,7 +159456,8 @@
             0.357
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 654,
@@ -156543,7 +159696,8 @@
             0.823
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 655,
@@ -156782,7 +159936,8 @@
             0.636
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 656,
@@ -157021,7 +160176,8 @@
             0.224
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 657,
@@ -157260,7 +160416,8 @@
             0.913
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 658,
@@ -157499,7 +160656,8 @@
             0.775
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 659,
@@ -157738,7 +160896,8 @@
             0.037
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 660,
@@ -157977,7 +161136,8 @@
             -0.425
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 661,
@@ -158216,7 +161376,8 @@
             -0.038
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 662,
@@ -158455,7 +161616,8 @@
             0.236
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 663,
@@ -158694,7 +161856,8 @@
             0.862
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 664,
@@ -158933,7 +162096,8 @@
             0.651
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 665,
@@ -159172,7 +162336,8 @@
             0.67
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 666,
@@ -159411,7 +162576,8 @@
             0.666
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 667,
@@ -159650,7 +162816,8 @@
             0.993
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 668,
@@ -159889,7 +163056,8 @@
             0.354
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 669,
@@ -160128,7 +163296,8 @@
             0.035
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 670,
@@ -160367,7 +163536,8 @@
             0.619
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 671,
@@ -160606,7 +163776,8 @@
             -0.558
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 672,
@@ -160845,7 +164016,8 @@
             -0.558
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 673,
@@ -161084,7 +164256,8 @@
             0.24
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 674,
@@ -161323,7 +164496,8 @@
             0.58
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 675,
@@ -161562,7 +164736,8 @@
             -0.141
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 676,
@@ -161801,7 +164976,8 @@
             0.538
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 677,
@@ -162040,7 +165216,8 @@
             0.224
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 678,
@@ -162279,7 +165456,8 @@
             -0.466
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 679,
@@ -162518,7 +165696,8 @@
             0.886
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 680,
@@ -162757,7 +165936,8 @@
             0.689
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 681,
@@ -162996,7 +166176,8 @@
             0.251
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 682,
@@ -163235,7 +166416,8 @@
             0.699
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 683,
@@ -163474,7 +166656,8 @@
             0.624
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 684,
@@ -163713,7 +166896,8 @@
             0.363
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 685,
@@ -163952,7 +167136,8 @@
             0.34
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 686,
@@ -164191,7 +167376,8 @@
             0.839
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 687,
@@ -164430,7 +167616,8 @@
             0.02
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 688,
@@ -164669,7 +167856,8 @@
             -0.044
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 689,
@@ -164908,7 +168096,8 @@
             0.387
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 690,
@@ -165147,7 +168336,8 @@
             0.442
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 691,
@@ -165386,7 +168576,8 @@
             0.51
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 692,
@@ -165625,7 +168816,8 @@
             0.544
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 693,
@@ -165864,7 +169056,8 @@
             0.593
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 694,
@@ -166103,7 +169296,8 @@
             0.665
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 695,
@@ -166342,7 +169536,8 @@
             0.917
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 696,
@@ -166581,7 +169776,8 @@
             0.102
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 697,
@@ -166820,7 +170016,8 @@
             0.108
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 698,
@@ -167059,7 +170256,8 @@
             0.108
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 699,
@@ -167298,7 +170496,8 @@
             0.953
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 700,
@@ -167537,7 +170736,8 @@
             0.989
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 701,
@@ -167776,7 +170976,8 @@
             1.429
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 702,
@@ -168015,7 +171216,8 @@
             0.175
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 703,
@@ -168254,7 +171456,8 @@
             0.016
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 704,
@@ -168493,7 +171696,8 @@
             0.778
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 705,
@@ -168732,7 +171936,8 @@
             0.778
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 706,
@@ -168971,7 +172176,8 @@
             0.778
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 707,
@@ -169210,7 +172416,8 @@
             0.64
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 708,
@@ -169449,7 +172656,8 @@
             0.345
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 709,
@@ -169688,7 +172896,8 @@
             0.375
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 710,
@@ -169927,7 +173136,8 @@
             0.658
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 711,
@@ -170166,7 +173376,8 @@
             0.654
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 712,
@@ -170405,7 +173616,8 @@
             0.743
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 713,
@@ -170644,7 +173856,8 @@
             0.684
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 714,
@@ -170883,7 +174096,8 @@
             -0.029
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 715,
@@ -171122,7 +174336,8 @@
             0.318
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 716,
@@ -171361,7 +174576,8 @@
             0.944
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 717,
@@ -171600,7 +174816,8 @@
             0.995
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 718,
@@ -171839,7 +175056,8 @@
             0.966
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 719,
@@ -172078,7 +175296,8 @@
             -0.311
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 720,
@@ -172317,7 +175536,8 @@
             0.625
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 721,
@@ -172556,7 +175776,8 @@
             0.656
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 722,
@@ -172795,7 +176016,8 @@
             0.264
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 723,
@@ -173034,7 +176256,8 @@
             -0.503
           ]
         ]
-      ]
+      ],
+      "tags": []
     },
     {
       "id": 724,
@@ -173273,7 +176496,8 @@
             0.699
           ]
         ]
-      ]
+      ],
+      "tags": []
     }
   ],
   "transitions": [
