@@ -1,5 +1,6 @@
 import { useState } from "react";
 import BeltRequirements from "./BeltRequirements.jsx";
+import TechniqueViewer from "./TechniqueViewer.jsx";
 import i18n from "./i18n.js";
 import { BELTS, BG, SURFACE, SURFACE2, BORDER, TEXT, TEXT_MUTED, ACCENT, FF, FF_DISPLAY } from "./theme.js";
 import tree from "./data/techniques.js";
@@ -319,7 +320,7 @@ export default function App() {
               style={{
                 background: SURFACE, border: `1px solid ${BORDER}`,
                 borderRadius: 14, padding: "20px 24px",
-                maxWidth: 420, width: "100%",
+                maxWidth: 520, width: "100%",
                 boxShadow: "0 8px 40px rgba(0,0,0,0.7)",
               }}
             >
@@ -337,6 +338,9 @@ export default function App() {
                   lineHeight: 1.2, color: TEXT,
                 }}>{nd.n}</span>
               </div>
+
+              {/* Technique animation */}
+              <TechniqueViewer techniqueName={nd.n} />
 
               {/* Description */}
               <p style={{
