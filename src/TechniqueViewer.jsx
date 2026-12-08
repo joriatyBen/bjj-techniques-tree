@@ -80,7 +80,7 @@ export default function TechniqueViewer({ techniqueName }) {
 
 function Overlay({ text }) {
   return (
-    <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#555", fontSize: 13, pointerEvents: "none" }}>
+    <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", color: TEXT_MUTED, fontSize: 13, pointerEvents: "none" }}>
       {text}
     </div>
   );

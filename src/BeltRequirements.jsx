@@ -1,17 +1,17 @@
 import i18n from "./i18n.js";
-import { BELTS, BG, SURFACE, SURFACE2, BORDER, TEXT, TEXT_MUTED, ACCENT, FF, FF_DISPLAY } from "./theme.js";
+import { BELTS, BG, SURFACE, SURFACE2, BORDER, TEXT, TEXT_MUTED, MAT, RED, GI_TEXTURE, DOT_RING, FF, FF_DISPLAY } from "./theme.js";
 
 export default function BeltRequirements({ lang, onBack, onLangChange }) {
   const t = i18n[lang];
 
   return (
-    <div style={{ fontFamily: FF, background: BG, minHeight: "100vh", color: TEXT }}>
+    <div style={{ fontFamily: FF, background: BG, backgroundImage: GI_TEXTURE, minHeight: "100vh", color: TEXT }}>
 
       {/* ── HEADER ── */}
       <div style={{
         padding: "10px 16px",
-        borderBottom: `1px solid ${BORDER}`,
-        position: "sticky", top: 0, background: BG, zIndex: 10,
+        borderBottom: `3px solid ${RED}`,
+        position: "sticky", top: 0, background: "#f8f9f6", zIndex: 10,
         display: "flex", alignItems: "center", gap: 12, flexWrap: "wrap",
       }}>
         <button onClick={onBack} style={{
@@ -22,11 +22,11 @@ export default function BeltRequirements({ lang, onBack, onLangChange }) {
           whiteSpace: "nowrap",
         }}>
           <span style={{ fontSize: 14, lineHeight: 1 }}>&#8592;</span>
-          {t.backToTree}
+          {t.backToMap}
         </button>
 
         <div style={{ display: "flex", alignItems: "center", gap: 9 }}>
-          <div style={{ width: 3, height: 24, background: ACCENT, borderRadius: 2, flexShrink: 0 }} />
+          <div style={{ width: 14, height: 24, background: MAT, borderRadius: 2, flexShrink: 0, boxShadow: `inset 0 0 0 2px ${MAT}, inset 0 0 0 4px ${RED}` }} />
           <h1 style={{
             fontFamily: FF_DISPLAY, fontSize: 20, fontWeight: 800,
             letterSpacing: "0.05em", textTransform: "uppercase",
@@ -39,9 +39,9 @@ export default function BeltRequirements({ lang, onBack, onLangChange }) {
             <button key={l} onClick={() => onLangChange(l)} style={{
               padding: "5px 9px", borderRadius: 6, fontSize: 10, fontWeight: 700,
               cursor: "pointer", fontFamily: FF, textTransform: "uppercase",
-              border: lang === l ? `1px solid ${ACCENT}` : `1px solid ${BORDER}`,
-              background: lang === l ? ACCENT + "22" : "transparent",
-              color: lang === l ? ACCENT : TEXT_MUTED,
+              border: lang === l ? `1px solid ${MAT}` : `1px solid ${BORDER}`,
+              background: lang === l ? MAT : "transparent",
+              color: lang === l ? "#fff" : TEXT_MUTED,
               letterSpacing: "0.06em",
             }}>{l}</button>
           ))}
@@ -63,6 +63,7 @@ export default function BeltRequirements({ lang, onBack, onLangChange }) {
               {/* Belt header */}
               <div style={{
                 background: c.color,
+                boxShadow: `inset 0 -1px 0 ${c.border}`,
                 padding: "13px 20px",
                 display: "flex", justifyContent: "space-between",
                 alignItems: "center", flexWrap: "wrap", gap: 8,
@@ -118,7 +119,7 @@ export default function BeltRequirements({ lang, onBack, onLangChange }) {
                       <span style={{
                         position: "absolute", left: 0, top: "0.52em",
                         width: 6, height: 6, borderRadius: "50%",
-                        background: c.color, display: "block", flexShrink: 0,
+                        background: c.color, boxShadow: DOT_RING, display: "block", flexShrink: 0,
                       }} />
                       {req}
                     </li>
