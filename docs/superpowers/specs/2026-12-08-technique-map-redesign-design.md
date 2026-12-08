@@ -1,7 +1,7 @@
 # Technique Map Redesign — Design
 
 **Date:** 2026-12-08
-**Status:** Draft; domain questions resolved 2026-12-08, awaiting approval
+**Status:** Approved and implemented 2026-12-08 (merged into `grapplemap-animations`). Review minors also fixed; see git log.
 
 ## Intent
 
