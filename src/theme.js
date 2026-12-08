@@ -11,6 +11,7 @@ export const BELTS = {
 export const BG             = "#f1f2ee";
 export const SURFACE        = "#ffffff";
 export const SURFACE2       = "#ffffff";
+export const HEADER_BG      = "#f8f9f6";
 export const BORDER         = "#d6dbd3";
 export const TEXT           = "#1d2a22";
 export const TEXT_MUTED     = "#5d6b62";
