@@ -4,7 +4,7 @@ import { BELTS, SURFACE, BORDER, TEXT, TEXT_MUTED, MAT, RED, DOT_RING, FF, FF_DI
 
 export function TechniqueChip({ technique, onClick }) {
   return (
-    <button onClick={onClick} style={{
+    <button className="technique-chip" onClick={onClick} style={{
       display: "inline-flex", alignItems: "center", gap: 7, minHeight: 40,
       padding: "8px 13px", borderRadius: 8, border: `1px solid ${BORDER}`,
       background: SURFACE, color: TEXT, fontSize: 14, fontFamily: FF,

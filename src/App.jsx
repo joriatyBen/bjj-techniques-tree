@@ -6,7 +6,7 @@ import TechniqueModal from "./TechniqueModal.jsx";
 import i18n from "./i18n.js";
 import tree from "./data/techniques.js";
 import { filterArea, findTechnique, parseHash, slugify } from "./techniqueMap.js";
-import { BELTS, BG, SURFACE, BORDER, TEXT, TEXT_MUTED, MAT, RED, GI_TEXTURE, HEADER_BG, FF, FF_DISPLAY } from "./theme.js";
+import { BELTS, BG, SURFACE, BORDER, TEXT, TEXT_MUTED, MAT, RED, GI_TEXTURE, HEADER_BG, MAT_TEXT, FF, FF_DISPLAY } from "./theme.js";
 
 const findArea = (id) => tree.c.find((a) => a.id === id);
 
@@ -31,20 +31,20 @@ function SearchResults({ lang, query, belt, onOpenTechnique }) {
 
 function BeltFilter({ lang, belt, onChange }) {
   const t = i18n[lang];
-  const chip = (active, color, activeText, inactiveText) => ({
+  const chip = (active, color, activeText, inactiveText, inactiveBorder = color + "55") => ({
     padding: "4px 12px", borderRadius: 20, fontSize: 11, fontWeight: 600, cursor: "pointer",
     fontFamily: FF, whiteSpace: "nowrap", minHeight: 28,
-    border: `1px solid ${active ? color : color + "55"}`,
+    border: `1px solid ${active ? color : inactiveBorder}`,
     background: active ? color : SURFACE,
     color: active ? activeText : inactiveText,
   });
   return (
     <div style={{ padding: "7px 16px", display: "flex", alignItems: "center", gap: 5, flexWrap: "wrap" }}>
       <span style={{ fontSize: 12, color: TEXT_MUTED, fontWeight: 600, marginRight: 2 }}>{t.filterByBelt}</span>
-      <button onClick={() => onChange(null)} style={chip(!belt, MAT, "#fff", TEXT_MUTED)}>{t.all}</button>
+      <button onClick={() => onChange(null)} style={chip(!belt, MAT, MAT_TEXT, TEXT_MUTED)}>{t.all}</button>
       {Object.entries(BELTS).map(([k, v]) => (
         <button key={k} onClick={() => onChange(belt === k ? null : k)}
-          style={chip(belt === k, v.color, v.text, k === "W" ? TEXT_MUTED : v.color)}>{t.belts[k]}</button>
+          style={k === "W" ? chip(belt === k, v.color, v.text, TEXT_MUTED, v.border) : chip(belt === k, v.color, v.text, v.color)}>{t.belts[k]}</button>
       ))}
     </div>
   );
@@ -56,6 +56,8 @@ export default function App() {
   const [belt, setBelt] = useState(null);
   const [hash, setHash] = useState(() => window.location.hash);
   const t = i18n[lang];
+
+  useEffect(() => { document.documentElement.lang = lang; }, [lang]);
 
   useEffect(() => {
     const onHashChange = () => setHash(window.location.hash);
@@ -102,19 +104,21 @@ export default function App() {
           padding: "10px 16px", display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap",
           borderBottom: `1px solid ${BORDER}`,
         }}>
+          <h1 style={{ margin: 0, marginRight: "auto" }}>
           <button onClick={goHome} style={{
-            display: "flex", alignItems: "center", gap: 9, marginRight: "auto",
+            display: "flex", alignItems: "center", gap: 9,
             background: "none", border: 0, padding: 0, cursor: "pointer",
           }}>
             <span style={{
               width: 14, height: 26, background: MAT, borderRadius: 2, flexShrink: 0,
               boxShadow: `inset 0 0 0 2px ${MAT}, inset 0 0 0 4px ${RED}`,
             }} />
-            <h1 style={{
+            <span style={{
               fontFamily: FF_DISPLAY, fontSize: 22, fontWeight: 800, letterSpacing: "0.04em",
-              textTransform: "uppercase", margin: 0, lineHeight: 1, color: TEXT,
-            }}>{t.title}</h1>
+              textTransform: "uppercase", lineHeight: 1, color: TEXT,
+            }}>{t.title}</span>
           </button>
+          </h1>
 
           <input
             type="search" placeholder={t.searchPlaceholder} aria-label={t.searchPlaceholder}
@@ -135,7 +139,7 @@ export default function App() {
                 fontFamily: FF, textTransform: "uppercase", letterSpacing: "0.06em",
                 border: `1px solid ${lang === l ? MAT : BORDER}`,
                 background: lang === l ? MAT : "transparent",
-                color: lang === l ? "#fff" : TEXT_MUTED,
+                color: lang === l ? MAT_TEXT : TEXT_MUTED,
               }}>{l}</button>
             ))}
           </div>

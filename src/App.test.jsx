@@ -98,3 +98,28 @@ test("popup moves focus to Close and returns it on close", () => {
   act(() => document.activeElement.click());
   expect(document.activeElement.textContent).toBe("Double Leg");
 });
+
+test("technique chips carry the hover class", () => {
+  render();
+  setHash("#standing");
+  const chip = [...el.querySelectorAll("button")].find((b) => b.textContent === "Double Leg");
+  expect(chip.className).toBe("technique-chip");
+});
+
+test("inactive White belt filter uses the visible belt border colour", () => {
+  render();
+  const white = [...el.querySelectorAll("button")].find((b) => b.textContent === "White");
+  expect(white.style.border).toContain("rgb(139, 144, 160)"); // BELTS.W.border #8b90a0
+});
+
+test("no headings nested inside buttons", () => {
+  render();
+  expect(el.querySelectorAll("button h1, button h2, button h3").length).toBe(0);
+  expect(el.querySelector("h1").textContent).toBe("BJJ Technique Map");
+});
+
+test("html lang follows the language toggle", () => {
+  render();
+  act(() => [...el.querySelectorAll("button")].find((b) => b.textContent === "de").click());
+  expect(document.documentElement.lang).toBe("de");
+});

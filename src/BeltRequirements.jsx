@@ -1,5 +1,5 @@
 import i18n from "./i18n.js";
-import { BELTS, BG, SURFACE, SURFACE2, BORDER, TEXT, TEXT_MUTED, MAT, RED, GI_TEXTURE, DOT_RING, HEADER_BG, FF, FF_DISPLAY } from "./theme.js";
+import { BELTS, BG, SURFACE, BORDER, TEXT, TEXT_MUTED, MAT, RED, GI_TEXTURE, DOT_RING, HEADER_BG, MAT_TEXT, FF, FF_DISPLAY } from "./theme.js";
 
 export default function BeltRequirements({ lang, onBack, onLangChange }) {
   const t = i18n[lang];
@@ -17,7 +17,7 @@ export default function BeltRequirements({ lang, onBack, onLangChange }) {
         <button onClick={onBack} style={{
           padding: "6px 13px", borderRadius: 8, fontSize: 12, fontWeight: 600,
           cursor: "pointer", border: `1px solid ${BORDER}`,
-          background: SURFACE2, color: TEXT, fontFamily: FF,
+          background: SURFACE, color: TEXT, fontFamily: FF,
           display: "flex", alignItems: "center", gap: 6,
           whiteSpace: "nowrap",
         }}>
@@ -41,7 +41,7 @@ export default function BeltRequirements({ lang, onBack, onLangChange }) {
               cursor: "pointer", fontFamily: FF, textTransform: "uppercase",
               border: lang === l ? `1px solid ${MAT}` : `1px solid ${BORDER}`,
               background: lang === l ? MAT : "transparent",
-              color: lang === l ? "#fff" : TEXT_MUTED,
+              color: lang === l ? MAT_TEXT : TEXT_MUTED,
               letterSpacing: "0.06em",
             }}>{l}</button>
           ))}

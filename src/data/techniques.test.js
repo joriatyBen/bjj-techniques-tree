@@ -23,6 +23,7 @@ test("every technique has a valid belt", () => {
 test("technique names and slugs are unique", () => {
   expect(new Set(names).size).toBe(names.length);
   expect(new Set(names.map(slugify)).size).toBe(names.length);
+  for (const n of names) expect(slugify(n)).not.toBe(""); // a name with no [a-z0-9] could never be linked
 });
 
 test("every technique has en+de description and a mapping key; no extra keys", () => {

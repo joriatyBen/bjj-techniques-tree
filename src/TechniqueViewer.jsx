@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { TEXT_MUTED, BORDER, SURFACE2, TEXT } from "./theme.js";
+import { TEXT_MUTED, BORDER, SURFACE, TEXT } from "./theme.js";
 import mapping from "./data/grapplemapMapping.js";
 import { getPool, pickRandom, pickReload } from "./grapplemap/selection.js";
 
@@ -64,14 +64,14 @@ export default function TechniqueViewer({ techniqueName }) {
 
   return (
     <div style={{ marginBottom: 14 }}>
-      <div style={{ position: "relative", width: "100%", height: 280, borderRadius: 10, overflow: "hidden", border: `1px solid ${BORDER}`, background: "#fff" }}>
+      <div style={{ position: "relative", width: "100%", height: 280, borderRadius: 10, overflow: "hidden", border: `1px solid ${BORDER}`, background: SURFACE }}>
         <canvas ref={canvasRef} style={{ width: "100%", height: "100%", display: "block", outline: "none" }} />
         {status === "loading" && <Overlay text="Loading animation…" />}
         {status === "error" && <Overlay text="Could not load animation." />}
         <button
           onClick={() => setCurrentId((id) => pickReload(pool, id))}
           title="Show another technique variation"
-          style={{ position: "absolute", top: 8, right: 8, width: 32, height: 32, borderRadius: 8, cursor: "pointer", border: `1px solid ${BORDER}`, background: SURFACE2, color: TEXT, fontSize: 15, display: pool.length > 1 ? "flex" : "none", alignItems: "center", justifyContent: "center" }}
+          style={{ position: "absolute", top: 8, right: 8, width: 32, height: 32, borderRadius: 8, cursor: "pointer", border: `1px solid ${BORDER}`, background: SURFACE, color: TEXT, fontSize: 15, display: pool.length > 1 ? "flex" : "none", alignItems: "center", justifyContent: "center" }}
         >↻</button>
       </div>
     </div>
