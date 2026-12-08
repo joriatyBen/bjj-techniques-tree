@@ -67,8 +67,9 @@ area (over a mini tree per area).
 
 **Overview** (`#` empty): header (title, search, Belt Requirements, EN/DE),
 belt filter row, then a responsive grid of six cards. Each card: area name,
-one-line intro (i18n, EN+DE), technique count (respects the belt filter).
-Click → area page.
+one-line intro (i18n, EN+DE), technique count (respects the belt filter),
+and a thin **belt bar**: one segment per belt level, width proportional to
+that level's technique count in the area. Click → area page.
 
 ```
 ┌ Standing ──────┐ ┌ Positions ─────┐ ┌ Sweeps ────────┐
@@ -257,6 +258,33 @@ Monkey Roll [P], Cartwheel [P], Wheelbarrow Escape [P]
   Spine Crank / Spine Lock, Compression Locks, Uncategorized,
   Diseases & Injuries, Conditioning
 
+### Visual design: "Tatami"
+
+The look comes from the BJJ gym rather than generic UI: the page is a white
+gi, area cards are mat tiles, red is the competition-area border line.
+Replaces the current dark navy + gold theme **app-wide** (overview, area page,
+popup, Belt Requirements) by changing the tokens in `theme.js`.
+
+| Token | Hex | Use |
+|---|---|---|
+| gi | `#f1f2ee` | page background, with faint woven texture (two 1 px repeating gradients) |
+| surface | `#ffffff` | chips, inputs, buttons, popup |
+| ink | `#1d2a22` | body text |
+| muted | `#5d6b62` | secondary text |
+| line | `#d6dbd3` | borders |
+| mat | `#2f6e4b` | card tiles, area/group headings, active toggles |
+| red | `#c8352f` | mat border: card inner border, header bottom edge, group heading underline, breadcrumb, focus ring |
+
+- **Cards:** mat-green tile, faint vertical straw texture, red inner border
+  line inset from the edge (as on a competition mat). Text white / `#cfe3d5`.
+- **Header:** near-white, 3 px red bottom edge.
+- **Chips:** white, 1 px `line` border; hover = green outline. Belt dots get a
+  thin dark ring so the white belt stays visible on white.
+- **Popup:** white, green top edge. The GrappleMap canvas already clears to
+  white, so the animation needs no change.
+- **Belt colours** (`BELTS`) are unchanged.
+- Fonts unchanged (Barlow Condensed display, Jost body).
+
 ## Constraints
 
 - React 19 + Vite, inline styles, colours from `theme.js`. No new dependencies.
@@ -270,7 +298,9 @@ Monkey Roll [P], Cartwheel [P], Wheelbarrow Escape [P]
   `flat`, `lines`, `maxD`, layout constants) are deleted, `filterTree` /
   `countLeaves` kept and tested.
 - Technique slug format in the hash (lowercase, dashes; must be unique).
-- Exact card/chip styling within the existing dark theme and fonts.
+- Fine-tuning of spacing and sizes within the Tatami tokens; the prototype
+  (`.superpowers/brainstorm/*/content/page-prototype-tatami.html`, not
+  committed) is the visual reference.
 - Whether the key migration is done by hand or a one-off script (script not
   committed).
 - Removing now-unused i18n keys (`expandAll`, `collapseAll`) and updating
