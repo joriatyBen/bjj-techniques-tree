@@ -1,9 +1,7 @@
 import tree from "./techniques.js";
 import descriptions from "./descriptions.js";
 import mapping from "./grapplemapMapping.js";
-
-// Task 2 replaces this with: import { slugify } from "../techniqueMap.js";
-const slugify = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+import { slugify } from "../techniqueMap.js";
 
 const leaves = [];
 const walk = (node, depth) => (node.c ? node.c.forEach((ch) => walk(ch, depth + 1)) : leaves.push({ ...node, depth }));
