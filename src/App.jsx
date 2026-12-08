@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import BeltRequirements from "./BeltRequirements.jsx";
 import Overview from "./Overview.jsx";
 import AreaPage, { ChipList, groupHeadingStyle } from "./AreaPage.jsx";
@@ -55,9 +55,6 @@ export default function App() {
   const [query, setQuery] = useState("");
   const [belt, setBelt] = useState(null);
   const [hash, setHash] = useState(() => window.location.hash);
-  // True when the open technique was opened by a click here, so Back/Close can
-  // use history.back(); false for deep links, where back would leave the site.
-  const openedInApp = useRef(false);
   const t = i18n[lang];
 
   useEffect(() => {
@@ -74,16 +71,19 @@ export default function App() {
   const area = route.view === "area" ? findArea(route.area) : null;
   const technique = area ? findTechnique(area, route.tech) : null;
 
+  // The history entry itself records whether the app pushed it, so Close can use
+  // history.back() only when that stays on the site (not for deep links, and not
+  // after browser Back/Forward landed on an entry the app didn't push).
   const openTechnique = (areaId, tech) => {
-    openedInApp.current = true;
-    navigate(`${areaId}/${slugify(tech.n)}`);
+    window.history.pushState({ inApp: true }, "", `#${areaId}/${slugify(tech.n)}`);
+    setHash(window.location.hash);
   };
   const closeTechnique = () => {
-    if (openedInApp.current) {
-      openedInApp.current = false;
+    if (window.history.state?.inApp) {
       window.history.back();
     } else {
-      navigate(route.area);
+      window.history.replaceState(null, "", `#${route.area}`);
+      setHash(window.location.hash);
     }
   };
   const goHome = () => { setQuery(""); navigate(""); };
@@ -122,7 +122,7 @@ export default function App() {
             style={{
               flex: "1 1 160px", maxWidth: 280, padding: "7px 12px", borderRadius: 8,
               border: `1px solid ${BORDER}`, background: SURFACE, color: TEXT,
-              fontSize: 13, fontFamily: FF, outline: "none",
+              fontSize: 13, fontFamily: FF,
             }}
           />
 

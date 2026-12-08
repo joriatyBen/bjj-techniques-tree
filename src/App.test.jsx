@@ -62,3 +62,39 @@ test("search with no matches shows the message", () => {
   });
   expect(text()).toContain("No techniques match");
 });
+
+test("Close after Back onto a deep-linked entry does not leave the site", () => {
+  const back = vi.spyOn(history, "back");
+  location.hash = "#standing/double-leg";
+  render();
+  // In-app open of another technique, then browser Back lands on an entry the app never pushed.
+  act(() => [...el.querySelectorAll("button")].find((b) => b.textContent === "Close").click());
+  act(() => [...el.querySelectorAll("button")].find((b) => b.textContent === "Single Leg").click());
+  act(() => {
+    history.replaceState(null, "", "#standing/double-leg");
+    window.dispatchEvent(new HashChangeEvent("hashchange"));
+  });
+  act(() => [...el.querySelectorAll("button")].find((b) => b.textContent === "Close").click());
+  expect(back).not.toHaveBeenCalled();
+  expect(location.hash).toBe("#standing");
+});
+
+test("search box keeps a visible focus outline", () => {
+  render();
+  expect(el.querySelector("input").style.outline).not.toBe("none");
+});
+
+test("popup moves focus to Close and returns it on close", () => {
+  render();
+  setHash("#standing");
+  const chip = [...el.querySelectorAll("button")].find((b) => b.textContent === "Double Leg");
+  chip.focus();
+  act(() => chip.click());
+  expect(document.activeElement.textContent).toBe("Close");
+  vi.spyOn(history, "back").mockImplementation(() => {
+    history.replaceState(null, "", "#standing");
+    window.dispatchEvent(new HashChangeEvent("hashchange"));
+  });
+  act(() => document.activeElement.click());
+  expect(document.activeElement.textContent).toBe("Double Leg");
+});

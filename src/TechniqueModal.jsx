@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import TechniqueViewer from "./TechniqueViewer.jsx";
 import i18n from "./i18n.js";
 import descriptions from "./data/descriptions.js";
@@ -8,6 +8,14 @@ export default function TechniqueModal({ technique, lang, onClose }) {
   const t = i18n[lang];
   const belt = BELTS[technique.b];
   const text = (descriptions[lang] || descriptions.en)[technique.n];
+  const closeRef = useRef(null);
+
+  // Move focus into the dialog, and give it back to the opener on close.
+  useEffect(() => {
+    const opener = document.activeElement;
+    closeRef.current.focus();
+    return () => opener?.focus?.();
+  }, []);
 
   useEffect(() => {
     const onKey = (e) => { if (e.key === "Escape") onClose(); };
@@ -41,7 +49,7 @@ export default function TechniqueModal({ technique, lang, onClose }) {
 
         <p style={{ fontSize: 14, lineHeight: 1.65, color: TEXT_MUTED, margin: 0 }}>{text || t.noDescription}</p>
 
-        <button onClick={onClose} style={{
+        <button ref={closeRef} onClick={onClose} style={{
           marginTop: 16, padding: "9px 20px", borderRadius: 8, fontSize: 13, fontWeight: 600,
           cursor: "pointer", border: `1px solid ${BORDER}`, background: SURFACE,
           color: TEXT, fontFamily: FF, width: "100%",
